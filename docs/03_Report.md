@@ -55,7 +55,7 @@ The analytical warehouse follows a **star schema** implemented in `sql/schema.sq
 2. **`src/02_clean_data.py`:** Cleans dimensions/events, normalizes timestamps to UTC, assigns `session_id` via 30-minute inactivity gaps, flags bots, exports star-schema CSVs plus `reports/manual_session_verification.csv`.
 3. **`src/03_load_sql.py`:** Builds `data/web_analytics.db`, loads all 6 tables, creates analytical views, and exports results for all 7 queries in `sql/queries.sql` (`JOIN`, `GROUP BY`, `CASE`, `LAG`) to `reports/sql_results/`.
 4. **`src/04_analysis_charts.py`:** Computes KPIs into `reports/kpis.json` and renders 4 charts (`01_monthly_trend.png`, `02_by_region.png`, `03_by_category.png`, `04_problem_area.png`).
-5. **Power BI & Oracle Equivalents:** Full Oracle scripts (`sql/schema_oracle.sql`, `sql/views_oracle.sql`, `sql/queries_oracle.sql`) and step-by-step Power BI DAX & 3-page dashboard build specifications (`docs/PowerBI_Guide.md`).
+5. **Interactive Dashboards & Oracle Equivalents:** Full Oracle SQL equivalents (`sql/schema_oracle.sql`, `sql/views_oracle.sql`, `sql/queries_oracle.sql`), an interactive Streamlit dashboard (`app.py`), and a formula-driven Excel workbook (`reports/Website_Traffic_Dashboard.xlsx`).
 
 ---
 

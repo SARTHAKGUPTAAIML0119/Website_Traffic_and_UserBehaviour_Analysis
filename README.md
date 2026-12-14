@@ -47,9 +47,7 @@ website-traffic-analysis/
 │   ├── 03_Report.md
 │   ├── Data_Dictionary.xlsx
 │   ├── ER_Diagram_Guide.md
-│   ├── PowerBI_Guide.md
-│   ├── Excel_Route_Guide.md
-│   ├── Viva_Prep.md
+│   ├── er_diagram.png
 │   └── Final_Review_Checklist.md
 ├── sql/
 │   ├── schema.sql                  # SQLite star-schema DDL
@@ -64,7 +62,8 @@ website-traffic-analysis/
 │   ├── 02_clean_data.py
 │   ├── 03_load_sql.py
 │   ├── 04_analysis_charts.py
-│   └── 05_build_excel_dashboard.py
+│   ├── 05_build_excel_dashboard.py
+│   └── 06_build_er_diagram.py
 ├── tests/
 │   └── test_pipeline.py
 ├── reports/
@@ -129,5 +128,5 @@ website-traffic-analysis/
 ---
 
 ## 7. AI Usage & Demo Link
-- **AI Assistance Disclosure:** AI assistance was used to structure documentation (`SRS`, `Data_Dictionary.xlsx`, `PowerBI_Guide.md`, `03_Report.md`), scaffold modular Python/SQL scripts, and author automated reconciliation tests; all outputs were executed and verified against SQLite and `test_pipeline.py`.
-- **Demo Video Link:** `<Insert YouTube / Google Drive demo walkthrough URL after recording Power BI & pipeline demo>`
+- **AI Assistance Disclosure:** AI assistance was used to structure documentation (`SRS`, `Data_Dictionary.xlsx`, `03_Report.md`, `er_diagram.png`), scaffold modular Python/SQL/Streamlit scripts, and author automated reconciliation tests; all outputs were executed and verified against SQLite and `test_pipeline.py`.
+- **Demo Video Link:** `<Insert YouTube / Google Drive demo walkthrough URL after recording Streamlit/Excel & pipeline demo>`
