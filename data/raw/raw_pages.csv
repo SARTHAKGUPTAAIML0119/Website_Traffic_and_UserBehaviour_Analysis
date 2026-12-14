@@ -1,0 +1,15 @@
+page_id,page_url,page_category,funnel_step
+PG_01,/,Landing,1
+PG_02,/products,Catalog,1
+PG_03,/products/analytics-pro,Product,2
+PG_04,/products/cloud-sync,Product,2
+PG_05,/pricing,Pricing,2
+PG_06,/cart,Funnel_Cart,3
+PG_07,/checkout,Funnel_Checkout,4
+PG_08,/order-confirmation,Conversion,5
+PG_09,/blog,Content,1
+PG_10,/blog/web-analytics-guide,Content,1
+PG_11,/support,Support,0
+PG_12,/about,Company,0
+PG_01,/, landing ,1
+PG_03,/products/analytics-pro,product,2

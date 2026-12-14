@@ -1,0 +1,7 @@
+traffic_source_id,traffic_source_name,channel_group
+SRC_01,Organic Search,Organic
+SRC_02,Paid Search,Paid
+SRC_03,Social Media,Social
+SRC_04,Email,Owned/CRM
+SRC_05,Direct,Direct
+SRC_06,Referral,Referral

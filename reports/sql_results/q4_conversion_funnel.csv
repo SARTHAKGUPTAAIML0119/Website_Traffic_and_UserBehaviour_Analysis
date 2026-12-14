@@ -1,0 +1,6 @@
+step_order,funnel_stage,sessions_reached,pct_of_human_sessions
+1,1. Landing / Visit,5174,100.0
+2,2. Product View,2283,44.12
+3,3. Add to Cart,1091,21.09
+4,4. Begin Checkout,677,13.08
+5,5. Purchase,463,8.95

@@ -1,0 +1,356 @@
+{
+  "total_sessions_all": 5539,
+  "human_sessions": 5174,
+  "bot_sessions": 365,
+  "bot_session_share_pct": 6.59,
+  "total_events_all": 17659,
+  "human_events": 10972,
+  "bot_events": 6687,
+  "bot_event_share_pct": 37.87,
+  "human_bounce_sessions": 2539,
+  "human_bounce_rate_pct": 49.07,
+  "human_conversions": 463,
+  "human_conversion_rate_pct": 8.95,
+  "total_revenue_usd": 51877.0,
+  "avg_order_value_usd": 112.05,
+  "avg_human_session_duration_sec": 124.3,
+  "avg_pages_per_human_session": 2.12,
+  "top_source_by_revenue": "Organic Search",
+  "top_source_by_conversion_rate": "Email",
+  "top_page_by_views": "/",
+  "funnel_steps": [
+    {
+      "step": 1,
+      "stage": "1. Landing / Visit",
+      "sessions": 5174,
+      "pct_of_human_sessions": 100.0
+    },
+    {
+      "step": 2,
+      "stage": "2. Product View",
+      "sessions": 2283,
+      "pct_of_human_sessions": 44.12
+    },
+    {
+      "step": 3,
+      "stage": "3. Add to Cart",
+      "sessions": 1091,
+      "pct_of_human_sessions": 21.09
+    },
+    {
+      "step": 4,
+      "stage": "4. Begin Checkout",
+      "sessions": 677,
+      "pct_of_human_sessions": 13.08
+    },
+    {
+      "step": 5,
+      "stage": "5. Purchase",
+      "sessions": 463,
+      "pct_of_human_sessions": 8.95
+    }
+  ],
+  "monthly_summary": [
+    {
+      "year": 2025,
+      "month": 1,
+      "month_name": "Jan",
+      "human_sessions": 331,
+      "bounce_sessions": 165,
+      "conversions": 22,
+      "revenue_usd": 2638.0,
+      "bounce_rate_pct": 49.85,
+      "conversion_rate_pct": 6.65
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "month_name": "Feb",
+      "human_sessions": 319,
+      "bounce_sessions": 170,
+      "conversions": 28,
+      "revenue_usd": 3392.0,
+      "bounce_rate_pct": 53.29,
+      "conversion_rate_pct": 8.78
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "month_name": "Mar",
+      "human_sessions": 369,
+      "bounce_sessions": 192,
+      "conversions": 30,
+      "revenue_usd": 2970.0,
+      "bounce_rate_pct": 52.03,
+      "conversion_rate_pct": 8.13
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "month_name": "Apr",
+      "human_sessions": 383,
+      "bounce_sessions": 167,
+      "conversions": 36,
+      "revenue_usd": 3714.0,
+      "bounce_rate_pct": 43.6,
+      "conversion_rate_pct": 9.4
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "month_name": "May",
+      "human_sessions": 405,
+      "bounce_sessions": 205,
+      "conversions": 41,
+      "revenue_usd": 4309.0,
+      "bounce_rate_pct": 50.62,
+      "conversion_rate_pct": 10.12
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "month_name": "Jun",
+      "human_sessions": 408,
+      "bounce_sessions": 207,
+      "conversions": 33,
+      "revenue_usd": 3207.0,
+      "bounce_rate_pct": 50.74,
+      "conversion_rate_pct": 8.09
+    },
+    {
+      "year": 2025,
+      "month": 7,
+      "month_name": "Jul",
+      "human_sessions": 418,
+      "bounce_sessions": 206,
+      "conversions": 32,
+      "revenue_usd": 3548.0,
+      "bounce_rate_pct": 49.28,
+      "conversion_rate_pct": 7.66
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "month_name": "Aug",
+      "human_sessions": 438,
+      "bounce_sessions": 223,
+      "conversions": 43,
+      "revenue_usd": 5297.0,
+      "bounce_rate_pct": 50.91,
+      "conversion_rate_pct": 9.82
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "month_name": "Sep",
+      "human_sessions": 445,
+      "bounce_sessions": 196,
+      "conversions": 48,
+      "revenue_usd": 5862.0,
+      "bounce_rate_pct": 44.04,
+      "conversion_rate_pct": 10.79
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "month_name": "Oct",
+      "human_sessions": 478,
+      "bounce_sessions": 227,
+      "conversions": 44,
+      "revenue_usd": 5166.0,
+      "bounce_rate_pct": 47.49,
+      "conversion_rate_pct": 9.21
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "month_name": "Nov",
+      "human_sessions": 567,
+      "bounce_sessions": 276,
+      "conversions": 50,
+      "revenue_usd": 5050.0,
+      "bounce_rate_pct": 48.68,
+      "conversion_rate_pct": 8.82
+    },
+    {
+      "year": 2025,
+      "month": 12,
+      "month_name": "Dec",
+      "human_sessions": 613,
+      "bounce_sessions": 305,
+      "conversions": 56,
+      "revenue_usd": 6724.0,
+      "bounce_rate_pct": 49.76,
+      "conversion_rate_pct": 9.14
+    }
+  ],
+  "regional_summary": [
+    {
+      "region": "APAC",
+      "human_sessions": 2093,
+      "bounce_sessions": 1008,
+      "conversions": 201,
+      "revenue_usd": 22839.0,
+      "bounce_rate_pct": 48.16,
+      "conversion_rate_pct": 9.6
+    },
+    {
+      "region": "North America",
+      "human_sessions": 1816,
+      "bounce_sessions": 893,
+      "conversions": 147,
+      "revenue_usd": 16263.0,
+      "bounce_rate_pct": 49.17,
+      "conversion_rate_pct": 8.09
+    },
+    {
+      "region": "Europe",
+      "human_sessions": 1265,
+      "bounce_sessions": 638,
+      "conversions": 115,
+      "revenue_usd": 12775.0,
+      "bounce_rate_pct": 50.43,
+      "conversion_rate_pct": 9.09
+    }
+  ],
+  "traffic_source_summary": [
+    {
+      "traffic_source_name": "Organic Search",
+      "channel_group": "Organic",
+      "human_sessions": 1482,
+      "bounce_sessions": 697,
+      "conversions": 142,
+      "revenue_usd": 15808.0,
+      "avg_duration_sec": 130.6,
+      "bounce_rate_pct": 47.03,
+      "conversion_rate_pct": 9.58
+    },
+    {
+      "traffic_source_name": "Email",
+      "channel_group": "Owned/CRM",
+      "human_sessions": 624,
+      "bounce_sessions": 207,
+      "conversions": 110,
+      "revenue_usd": 12670.0,
+      "avg_duration_sec": 192.2,
+      "bounce_rate_pct": 33.17,
+      "conversion_rate_pct": 17.63
+    },
+    {
+      "traffic_source_name": "Paid Search",
+      "channel_group": "Paid",
+      "human_sessions": 1061,
+      "bounce_sessions": 480,
+      "conversions": 109,
+      "revenue_usd": 12431.0,
+      "avg_duration_sec": 137.5,
+      "bounce_rate_pct": 45.24,
+      "conversion_rate_pct": 10.27
+    },
+    {
+      "traffic_source_name": "Direct",
+      "channel_group": "Direct",
+      "human_sessions": 754,
+      "bounce_sessions": 376,
+      "conversions": 56,
+      "revenue_usd": 5754.0,
+      "avg_duration_sec": 122.2,
+      "bounce_rate_pct": 49.87,
+      "conversion_rate_pct": 7.43
+    },
+    {
+      "traffic_source_name": "Social Media",
+      "channel_group": "Social",
+      "human_sessions": 926,
+      "bounce_sessions": 597,
+      "conversions": 27,
+      "revenue_usd": 2913.0,
+      "avg_duration_sec": 64.7,
+      "bounce_rate_pct": 64.47,
+      "conversion_rate_pct": 2.92
+    },
+    {
+      "traffic_source_name": "Referral",
+      "channel_group": "Referral",
+      "human_sessions": 327,
+      "bounce_sessions": 182,
+      "conversions": 19,
+      "revenue_usd": 2301.0,
+      "avg_duration_sec": 97.3,
+      "bounce_rate_pct": 55.66,
+      "conversion_rate_pct": 5.81
+    }
+  ],
+  "top_10_pages": [
+    {
+      "page_id": "PG_01",
+      "page_url": "/",
+      "page_category": "Landing",
+      "human_page_views": 2457,
+      "avg_time_on_page_sec": 49.4
+    },
+    {
+      "page_id": "PG_02",
+      "page_url": "/products",
+      "page_category": "Catalog",
+      "human_page_views": 1530,
+      "avg_time_on_page_sec": 54.0
+    },
+    {
+      "page_id": "PG_09",
+      "page_url": "/blog",
+      "page_category": "Content",
+      "human_page_views": 1093,
+      "avg_time_on_page_sec": 58.7
+    },
+    {
+      "page_id": "PG_06",
+      "page_url": "/cart",
+      "page_category": "Funnel_Cart",
+      "human_page_views": 1090,
+      "avg_time_on_page_sec": 72.5
+    },
+    {
+      "page_id": "PG_03",
+      "page_url": "/products/analytics-pro",
+      "page_category": "Product",
+      "human_page_views": 972,
+      "avg_time_on_page_sec": 119.8
+    },
+    {
+      "page_id": "PG_04",
+      "page_url": "/products/cloud-sync",
+      "page_category": "Product",
+      "human_page_views": 782,
+      "avg_time_on_page_sec": 120.1
+    },
+    {
+      "page_id": "PG_05",
+      "page_url": "/pricing",
+      "page_category": "Pricing",
+      "human_page_views": 719,
+      "avg_time_on_page_sec": 103.4
+    },
+    {
+      "page_id": "PG_07",
+      "page_url": "/checkout",
+      "page_category": "Funnel_Checkout",
+      "human_page_views": 673,
+      "avg_time_on_page_sec": 109.5
+    },
+    {
+      "page_id": "PG_10",
+      "page_url": "/blog/web-analytics-guide",
+      "page_category": "Content",
+      "human_page_views": 615,
+      "avg_time_on_page_sec": 51.6
+    },
+    {
+      "page_id": "PG_08",
+      "page_url": "/order-confirmation",
+      "page_category": "Conversion",
+      "human_page_views": 463,
+      "avg_time_on_page_sec": 51.4
+    }
+  ]
+}

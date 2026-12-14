@@ -1,0 +1,19 @@
+issue,rule_applied,rows_affected
+Duplicate user rows in raw_users,Drop duplicate user_id rows keeping first occurrence,15
+Inconsistent country casing/abbreviations,Trim whitespace and map country aliases to canonical full names,45
+Missing region in raw_users,Backfill null region deterministically from standardized country,12
+Inconsistent user_segment casing/spacing,"Trim whitespace and standardize user_segment to New, Returning, or VIP",35
+Mixed or missing signup_date formats,Parse DD/MM/YYYY to YYYY-MM-DD and impute missing signup_date with 2024-01-01,50
+Duplicate/inconsistent page rows in raw_pages,Deduplicate on page_id keeping first canonical row and trim page_category,2
+Exact duplicate event rows in raw_events,Deduplicate on event_id keeping first occurrence,80
+Missing or unknown user_id in raw_events,Route orphan user events to quarantined_events.csv (no silent drop),25
+Invalid page_id (e.g. PG_99) in raw_events,Route invalid page events to quarantined_events.csv (no silent drop),15
+Mixed local timezone offsets in event_timestamp,"Parse ISO-8601 offsets (+05:30, -05:00, Z) and normalize all events to UTC",17659
+Missing or inconsistently formatted traffic_source,Trim/normalize channel aliases and impute null traffic_source as Direct,200
+Missing or inconsistently cased device_type,Trim/title-case device_type and impute nulls as Desktop,140
+Inconsistent event_type casing/whitespace,Trim whitespace and lowercase event_type values,75
+Missing time_on_page_sec,Impute null time_on_page_sec values with 0 seconds,120
+Negative time_on_page_sec,Clamp negative time_on_page_sec values to 0 seconds,45
+Extreme outlier time_on_page_sec (>1800s),Cap time_on_page_sec at 1800 seconds (30-min session cap),30
+Negative revenue_usd values,Replace negative revenue_usd values with 0.0,20
+Bot/crawler traffic mixed with human events,Flag bot user-agents or >30 events/min bursts with is_bot=1 (retained for ops reporting),6687

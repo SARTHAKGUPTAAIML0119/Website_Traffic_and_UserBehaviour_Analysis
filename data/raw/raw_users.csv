@@ -1,0 +1,1216 @@
+user_id,country,region,signup_date,user_segment,timezone_offset
+USR_0001,Germany,Europe,2024-11-01,Returning,+01:00
+USR_0002,United States,North America,2024-10-25,Returning,-05:00
+USR_0003,Canada,North America,2024-04-20,Returning,-05:00
+USR_0004,Germany,Europe,2025-01-31,Returning,+01:00
+USR_0005,India,APAC,2024-12-11,New,+05:30
+USR_0006,Australia,APAC,11/01/2025,New,+10:00
+USR_0007,Germany,Europe,2024-08-21,Returning,+01:00
+USR_0008,Germany,Europe,2025-03-22,Returning,+01:00
+USR_0009,India,APAC,2024-07-13,New,+05:30
+USR_0010,United States,North America,2025-02-06,New,-05:00
+USR_0011,United States,North America,2024-04-11,Returning,-05:00
+USR_0012,Australia,APAC,2024-05-03,Returning,+10:00
+USR_0013,United Kingdom,Europe,2024-09-20,Returning,+00:00
+USR_0014,Canada,North America,2024-10-04,New,-05:00
+USR_0015,United States,North America,2025-01-08,New,-05:00
+USR_0016,India,APAC,2024-05-28,Returning,+05:30
+USR_0017,United Kingdom,Europe,2025-03-12,New,+00:00
+USR_0018,India,APAC,2024-06-13,Returning,+05:30
+USR_0019,Canada,North America,2024-09-24,Returning,-05:00
+USR_0020,United Kingdom,Europe,2025-04-10,New,+00:00
+USR_0021,Germany,Europe,2024-09-26,New,+01:00
+USR_0022,United States,North America,2024-12-06,New,-05:00
+USR_0023,Australia,APAC,2025-03-30,VIP,+10:00
+USR_0024,Canada,North America,2025-05-02,Returning,-05:00
+USR_0025,Germany,Europe,2024-09-06,New,+01:00
+USR_0026,India,APAC,2024-07-27,VIP,+05:30
+USR_0027,United States,North America,2024-04-08,New,-05:00
+USR_0028,India,APAC,2024-09-25,New,+05:30
+USR_0029,India,APAC,2025-04-04,VIP,+05:30
+USR_0030,United Kingdom,Europe,2024-08-31,New,+00:00
+USR_0031,Germany,Europe,2024-06-23,new ,+01:00
+USR_0032,Australia,APAC,2024-02-23,Returning,+10:00
+USR_0033,United States,North America,2024-07-13,New,-05:00
+USR_0034,United States,North America,2024-04-28,Returning,-05:00
+USR_0035,United States,North America,2025-05-03,New,-05:00
+USR_0036,India,APAC,2024-09-20,New,+05:30
+USR_0037,India,APAC,2024-03-09,New,+05:30
+USR_0038,United States,North America,2024-02-03,New,-05:00
+USR_0039,India,APAC,2025-03-01,New,+05:30
+USR_0040,United Kingdom,Europe,2025-04-10,New,+00:00
+USR_0041,United States,North America,2025-01-16,VIP,-05:00
+USR_0042,Canada,North America,2024-03-02,New,-05:00
+USR_0043,Germany,Europe,2024-02-19,New,+01:00
+USR_0044,United States,North America,2024-04-08,New,-05:00
+USR_0045,Canada,North America,2025-01-10,New,-05:00
+USR_0046,Canada,North America,2025-01-17,New,-05:00
+USR_0047,United States,North America,2025-02-22,Returning,-05:00
+USR_0048,India,APAC,2024-02-18,New,+05:30
+USR_0049,United Kingdom,Europe,2024-03-17,VIP,+00:00
+USR_0050,India,APAC,2025-03-26,VIP,+05:30
+USR_0051,India,APAC,2025-04-09,New,+05:30
+USR_0052,India,APAC,2024-12-28,New,+05:30
+USR_0053,Germany,Europe,2024-02-23,New,+01:00
+USR_0054,United Kingdom,Europe,2024-02-04,Returning,+00:00
+USR_0055,Germany,Europe,2024-01-28,New,+01:00
+USR_0056,Germany,Europe,2024-12-11,Returning,+01:00
+USR_0057,United States,North America,,Returning,-05:00
+USR_0058,United Kingdom,Europe,2024-11-11,Returning,+00:00
+USR_0059,India,APAC,2024-05-11,Returning,+05:30
+USR_0060,India,APAC,2025-01-13,VIP,+05:30
+USR_0061,United Kingdom,Europe,2024-01-30,New,+00:00
+USR_0062,United States,North America,2025-02-18,New,-05:00
+USR_0063,United Kingdom,Europe,2025-03-21,New,+00:00
+USR_0064,Germany,Europe,2024-12-25,VIP,+01:00
+USR_0065,United Kingdom,Europe,2025-03-15,Returning,+00:00
+USR_0066,United Kingdom,Europe,2024-10-20,Returning,+00:00
+USR_0067,United Kingdom,Europe,2024-08-22,New,+00:00
+USR_0068,United States,North America,2024-06-10,VIP,-05:00
+USR_0069,India,APAC,2025-04-05,Returning,+05:30
+USR_0070,United States,North America,2024-12-14,Returning,-05:00
+USR_0071,India,APAC,2024-04-05,VIP,+05:30
+USR_0072,United States,North America,2025-04-23,New,-05:00
+USR_0073,Canada,North America,2024-01-30,New,-05:00
+USR_0074,India,APAC,2024-10-20,Returning,+05:30
+USR_0075,India,APAC,05/04/2024,New,+05:30
+USR_0076,India,APAC,2024-11-28,New,+05:30
+USR_0077,India,APAC,2024-07-25,New,+05:30
+USR_0078,United Kingdom,Europe,2024-08-06,New,+00:00
+USR_0079,United Kingdom,Europe,2024-12-01,VIP,+00:00
+USR_0080,Germany,Europe,2025-01-13,Returning,+01:00
+USR_0081,United Kingdom,Europe,2024-07-09,New,+00:00
+USR_0082,U.S.,North America,2025-05-13,New,-05:00
+USR_0083,Canada,North America,2024-09-06,New,-05:00
+USR_0084,India,APAC,2024-03-21,Returning,+05:30
+USR_0085,India,APAC,2024-01-04,VIP,+05:30
+USR_0086,India,APAC,2024-04-11,VIP,+05:30
+USR_0087,Germany,Europe,2024-12-11,New,+01:00
+USR_0088,United States,North America,2024-09-26,New,-05:00
+USR_0089,India,APAC,2024-06-17,New,+05:30
+USR_0090,United States,North America,2024-08-28,Returning,-05:00
+USR_0091,India,APAC,2025-02-23,New,+05:30
+USR_0092,Germany,Europe,2024-10-12,Returning,+01:00
+USR_0093,United States,North America,2024-01-30,Returning,-05:00
+USR_0094,U.S.,North America,2024-01-25,New,-05:00
+USR_0095,United States,North America,2024-08-29,New,-05:00
+USR_0096,United Kingdom,Europe,2024-07-21,New,+00:00
+USR_0097,United States,North America,2025-03-01,New,-05:00
+USR_0098,India,APAC,2024-10-18,New,+05:30
+USR_0099,india,APAC,2025-01-13,Returning,+05:30
+USR_0100,Australia,APAC,,New,+10:00
+USR_0101,Australia,APAC,2024-06-21,New,+10:00
+USR_0102,Germany,Europe,2024-11-24,Returning,+01:00
+USR_0103,India,APAC,2024-11-06,Returning,+05:30
+USR_0104,Australia,APAC,2024-12-26,New,+10:00
+USR_0105,Germany,Europe,2024-04-04,Returning,+01:00
+USR_0106,Germany,Europe,2024-11-16,VIP,+01:00
+USR_0107,United States,North America,2024-05-22,Returning,-05:00
+USR_0108,India,APAC,2025-01-30,Returning,+05:30
+USR_0109,India,APAC,2025-02-03,New,+05:30
+USR_0110,AU,APAC,2024-11-08,VIP,+10:00
+USR_0111,United States,North America,2025-04-18,New,-05:00
+USR_0112,India,APAC,2024-09-25,VIP,+05:30
+USR_0113,United States,North America,2024-01-13,Returning,-05:00
+USR_0114,United Kingdom,Europe,2024-10-30,New,+00:00
+USR_0115,India,APAC,2025-01-23,New,+05:30
+USR_0116,Canada,North America,2024-02-20,returning,-05:00
+USR_0117,Germany,Europe,2024-02-22,Returning,+01:00
+USR_0118,Germany,Europe,2024-05-16,New,+01:00
+USR_0119,United States,North America,2025-02-26,Returning,-05:00
+USR_0120,United Kingdom,Europe,2024-09-20,Returning,+00:00
+USR_0121,United Kingdom,Europe,2025-05-03,Returning,+00:00
+USR_0122,United Kingdom,Europe,2025-03-12,New,+00:00
+USR_0123,India,APAC,2024-10-04,New,+05:30
+USR_0124,United States,North America,2024-12-05,Returning,-05:00
+USR_0125,India,APAC,2024-06-14,New,+05:30
+USR_0126,United States,North America,2024-02-15,VIP,-05:00
+USR_0127,United States,North America,2024-07-18,New,-05:00
+USR_0128,India,APAC,2024-10-23,Returning,+05:30
+USR_0129,India,APAC,2024-04-01,New,+05:30
+USR_0130, uk ,Europe,2024-04-20,New,+00:00
+USR_0131,India,APAC,2024-01-08,Returning,+05:30
+USR_0132,Australia,APAC,2025-01-02,Returning,+10:00
+USR_0133,United Kingdom,Europe,2025-03-25,Returning,+00:00
+USR_0134,United States,North America,2025-02-17,VIP,-05:00
+USR_0135,United Kingdom,Europe,2024-07-08,VIP,+00:00
+USR_0136,India,APAC,2024-10-23,Returning,+05:30
+USR_0137,Australia,,2025-04-25,New,+10:00
+USR_0138,United States,North America,2024-10-22,Returning,-05:00
+USR_0139,Germany,Europe,2024-05-27,VIP,+01:00
+USR_0140,India,APAC,2024-06-18,New,+05:30
+USR_0141,United States,North America,2024-12-29,New,-05:00
+USR_0142,United States,North America,2024-08-11,Returning,-05:00
+USR_0143,Australia,APAC,2025-02-22,Returning,+10:00
+USR_0144,United Kingdom,Europe,2025-03-08,Returning,+00:00
+USR_0145,United States,North America,2024-01-18,VIP,-05:00
+USR_0146,India,APAC,2024-12-27,Returning,+05:30
+USR_0147,United States,North America,2024-07-03,New,-05:00
+USR_0148,United States,North America,2024-09-16,New,-05:00
+USR_0149,United States,North America,2024-05-12,New,-05:00
+USR_0150,India,APAC,2024-07-03,New,+05:30
+USR_0151,Canada,North America,2024-06-14,Returning,-05:00
+USR_0152,Canada,North America,2024-01-26,Returning,-05:00
+USR_0153,India,APAC,2025-01-26,New,+05:30
+USR_0154,United Kingdom,Europe,,New,+00:00
+USR_0155,India,APAC,2024-07-06,VIP,+05:30
+USR_0156,United Kingdom,Europe,2024-04-06,New,+00:00
+USR_0157,India,APAC,2024-03-21,Returning,+05:30
+USR_0158,United Kingdom,Europe,2024-07-05,New,+00:00
+USR_0159,Germany,Europe,2025-04-04,Returning,+01:00
+USR_0160,Germany,Europe,2025-04-17,New,+01:00
+USR_0161,India,APAC,2024-07-09,Returning,+05:30
+USR_0162,Australia,APAC,2024-09-09,New,+10:00
+USR_0163,India,APAC,2025-05-07,Returning,+05:30
+USR_0164,India,APAC,2024-04-27,New,+05:30
+USR_0165,United Kingdom,Europe,2025-04-17,New,+00:00
+USR_0166,United States,North America,2024-02-22,Returning,-05:00
+USR_0167,Canada,North America,2024-04-22,New,-05:00
+USR_0168,Canada,North America,2024-06-18,New,-05:00
+USR_0169,United States,North America,2024-01-19,New,-05:00
+USR_0170,Australia,APAC,2025-02-11,New,+10:00
+USR_0171,India,APAC,2025-03-03,New,+05:30
+USR_0172,United States,North America,2024-07-10,VIP,-05:00
+USR_0173,India,APAC,2025-02-22,New,+05:30
+USR_0174,Australia,APAC,2025-01-21,Returning,+10:00
+USR_0175,India,APAC,2025-02-04,VIP,+05:30
+USR_0176,India,APAC,2025-02-05,New,+05:30
+USR_0177,United States,North America,2024-10-13,Returning,-05:00
+USR_0178,Australia,APAC,2024-02-25,VIP,+10:00
+USR_0179,Canada,North America,2025-04-06,Returning,-05:00
+USR_0180,Germany,Europe,31/10/2024,New,+01:00
+USR_0181,Canada,North America,2025-03-26,new ,-05:00
+USR_0182,Canada,North America,2025-04-24,New,-05:00
+USR_0183,United States,North America,2024-04-03,Returning,-05:00
+USR_0184,United States,North America,2024-07-20,VIP,-05:00
+USR_0185,Germany,Europe,2024-04-06,VIP,+01:00
+USR_0186,United Kingdom,Europe,2024-01-26,New,+00:00
+USR_0187,United States,North America,2025-04-28,Returning,-05:00
+USR_0188,India,APAC,2025-04-06,New,+05:30
+USR_0189,Germany,Europe,10/04/2025,VIP,+01:00
+USR_0190,India,APAC,2025-03-17,New,+05:30
+USR_0191,Australia,APAC,,VIP,+10:00
+USR_0192,India,APAC,2024-09-18,Returning,+05:30
+USR_0193,India,APAC,2025-05-10,New,+05:30
+USR_0194,Canada,North America,2024-10-03,New,-05:00
+USR_0195,India,APAC,17/11/2024,Returning,+05:30
+USR_0196,India,APAC,2024-04-15,New,+05:30
+USR_0197,United Kingdom,Europe,2025-01-08,Returning,+00:00
+USR_0198,Canada,North America,2025-02-13,VIP,-05:00
+USR_0199,India,APAC,2024-12-05,Returning,+05:30
+USR_0200,United States,North America,2024-09-06,New,-05:00
+USR_0201,Germany,Europe,,New,+01:00
+USR_0202,Australia,APAC,2024-01-17,New,+10:00
+USR_0203,United States,North America,2024-11-09,VIP,-05:00
+USR_0204,India,APAC,,New,+05:30
+USR_0205,India,APAC,2025-01-21,New,+05:30
+USR_0206,India,APAC,2025-04-20,new ,+05:30
+USR_0207,India,APAC,2024-09-05,VIP,+05:30
+USR_0208,United Kingdom,Europe,2025-02-18,New,+00:00
+USR_0209,India,APAC,2024-12-24,VIP,+05:30
+USR_0210,United States,North America,2024-05-18,Returning,-05:00
+USR_0211,Germany,Europe,,Returning,+01:00
+USR_0212,United Kingdom,Europe,2024-01-27,VIP,+00:00
+USR_0213,India,APAC,2024-10-26,Returning,+05:30
+USR_0214,Canada,North America,2025-04-15,VIP,-05:00
+USR_0215,Germany,Europe,2024-11-25,New,+01:00
+USR_0216,Germany,Europe,2025-04-13,Returning,+01:00
+USR_0217,India,APAC,2024-01-29,Returning,+05:30
+USR_0218,India,APAC,2024-09-23,Returning,+05:30
+USR_0219,Australia,APAC,2025-01-25,VIP,+10:00
+USR_0220,United States,North America,2024-11-17,VIP,-05:00
+USR_0221,United States,North America,2025-03-16,Returning,-05:00
+USR_0222,United States,North America,2024-08-19,Returning,-05:00
+USR_0223,United Kingdom,Europe,2024-12-07,New,+00:00
+USR_0224,Australia,APAC,2024-07-28,New,+10:00
+USR_0225,India,APAC,2025-03-12,New,+05:30
+USR_0226,Australia,APAC,2024-02-29,New,+10:00
+USR_0227,India,APAC,2024-05-07,New,+05:30
+USR_0228,United Kingdom,Europe,2024-02-18,New,+00:00
+USR_0229,United Kingdom,Europe,2024-12-17,Returning,+00:00
+USR_0230,India,APAC,2024-04-26,New,+05:30
+USR_0231,India,APAC,2024-06-07,VIP,+05:30
+USR_0232,United States,North America,22/02/2025,Returning,-05:00
+USR_0233,Australia,APAC,2024-06-29,New,+10:00
+USR_0234,United Kingdom,Europe,2024-03-13,New,+00:00
+USR_0235,Australia,APAC,2024-01-11,New,+10:00
+USR_0236,Canada,North America,2024-04-23, vip,-05:00
+USR_0237,United States,North America,2025-04-02,New,-05:00
+USR_0238,Germany,Europe,2024-10-01,Returning,+01:00
+USR_0239,India,APAC,2025-05-12,VIP,+05:30
+USR_0240,India,APAC,2024-04-17,VIP,+05:30
+USR_0241,Canada,North America,2024-06-24,New,-05:00
+USR_0242,Germany,Europe,2024-03-22,New,+01:00
+USR_0243,India,APAC,2024-07-18,New,+05:30
+USR_0244,United States,North America,2024-10-08,new ,-05:00
+USR_0245,United Kingdom,Europe,2025-02-08,New,+00:00
+USR_0246,Canada,North America,2024-07-03,returning,-05:00
+USR_0247,United Kingdom,Europe,2025-01-20,VIP,+00:00
+USR_0248,United States,North America,2024-11-09,Returning,-05:00
+USR_0249,United States,North America,2024-05-25,Returning,-05:00
+USR_0250,United States,North America,2025-04-01,New,-05:00
+USR_0251,United Kingdom,Europe,2024-08-05,Returning,+00:00
+USR_0252,Canada,North America,2024-03-16,Returning,-05:00
+USR_0253,United States,North America,2025-04-26,VIP,-05:00
+USR_0254,India,APAC,2025-04-01,VIP,+05:30
+USR_0255,India,APAC,2024-01-25,New,+05:30
+USR_0256,Germany,Europe,2025-03-27,New,+01:00
+USR_0257,Canada,North America,2025-04-18,New,-05:00
+USR_0258,India,APAC,2025-02-18,new ,+05:30
+USR_0259,India,APAC,2024-05-07,VIP,+05:30
+USR_0260,United Kingdom,Europe,2024-11-11,New,+00:00
+USR_0261,India,APAC,2024-09-26,Returning,+05:30
+USR_0262,Canada,North America,2024-11-06,Returning,-05:00
+USR_0263,United States,North America,2024-11-04,New,-05:00
+USR_0264,India,APAC,2024-11-15,New,+05:30
+USR_0265,Australia,,2024-09-14,Returning,+10:00
+USR_0266,India,APAC,2024-12-11,Returning,+05:30
+USR_0267,India,APAC,2024-09-20,New,+05:30
+USR_0268,India,APAC,2024-01-09,New,+05:30
+USR_0269,India,,2024-01-18,Returning,+05:30
+USR_0270,India,APAC,2025-04-24,New,+05:30
+USR_0271,India,APAC,2025-03-30,VIP,+05:30
+USR_0272,India,APAC,2024-10-19,New,+05:30
+USR_0273,India,APAC,2024-03-28,New,+05:30
+USR_0274,United Kingdom,Europe,2025-01-25,Returning,+00:00
+USR_0275,United Kingdom,Europe,2024-03-12,Returning,+00:00
+USR_0276,United States,North America,2024-07-07,returning,-05:00
+USR_0277,United States,North America,2024-06-13,New,-05:00
+USR_0278,United States,North America,2024-01-07,VIP,-05:00
+USR_0279,Canada,North America,2025-02-07,Returning,-05:00
+USR_0280,Canada,North America,2024-09-11,New,-05:00
+USR_0281,india,APAC,2024-06-07,New,+05:30
+USR_0282,India,APAC,2024-09-10,New,+05:30
+USR_0283,India,APAC,2024-01-01,Returning,+05:30
+USR_0284,India,APAC,2024-08-06,New,+05:30
+USR_0285, uk ,,2024-09-16,Returning,+00:00
+USR_0286,United States,North America,2024-06-18,New,-05:00
+USR_0287,India,APAC,2025-02-19,VIP,+05:30
+USR_0288,United States,North America,2024-05-04,New,-05:00
+USR_0289,United States,North America,2024-03-09,VIP,-05:00
+USR_0290,India,APAC,2024-09-20,New,+05:30
+USR_0291,Canada,North America,2025-03-19,New,-05:00
+USR_0292,India,APAC,2024-07-06,Returning,+05:30
+USR_0293,Australia,APAC,2024-01-24,returning,+10:00
+USR_0294,India,APAC,2025-04-29,Returning,+05:30
+USR_0295,Canada,North America,2024-08-10,New,-05:00
+USR_0296,Australia,APAC,2024-03-27,Returning,+10:00
+USR_0297,AU,APAC,2024-11-03,Returning,+10:00
+USR_0298,Canada,North America,2024-06-08,Returning,-05:00
+USR_0299,Germany,,2025-04-13,New,+01:00
+USR_0300,United Kingdom,Europe,2024-05-26,Returning,+00:00
+USR_0301,Germany,Europe,2024-10-02,Returning,+01:00
+USR_0302,India,APAC,28/09/2024,VIP,+05:30
+USR_0303,United States,North America,2024-05-01,New,-05:00
+USR_0304,U.S.,North America,2024-09-06,New,-05:00
+USR_0305,Canada,North America,2024-02-24,Returning,-05:00
+USR_0306,United States,North America,2024-11-17,Returning,-05:00
+USR_0307,United States,North America,2025-01-14,Returning,-05:00
+USR_0308,United Kingdom,Europe,2025-04-20,New,+00:00
+USR_0309,India,APAC,,New,+05:30
+USR_0310,India,APAC,2024-05-22,Returning,+05:30
+USR_0311,United States,North America,2024-10-01,New,-05:00
+USR_0312,United States,North America,2024-12-12,New,-05:00
+USR_0313,India,APAC,2025-05-11,Returning,+05:30
+USR_0314,United States,North America,2024-01-13,Returning,-05:00
+USR_0315,United States,North America,2024-04-29,VIP,-05:00
+USR_0316,United States,North America,,New,-05:00
+USR_0317,United States,North America,2024-05-07,New,-05:00
+USR_0318,United Kingdom,Europe,2024-08-19,VIP,+00:00
+USR_0319,India,,2025-03-12,New,+05:30
+USR_0320,Australia,APAC,2024-01-16,New,+10:00
+USR_0321,Australia,APAC,2025-02-11,New,+10:00
+USR_0322,United States,North America,2024-11-04,Returning,-05:00
+USR_0323,United States,North America,2024-11-03, vip,-05:00
+USR_0324,United States,North America,2024-12-05,Returning,-05:00
+USR_0325,Canada,North America,2024-02-27,Returning,-05:00
+USR_0326,United Kingdom,Europe,08/01/2025,New,+00:00
+USR_0327,canada ,North America,2024-05-04,New,-05:00
+USR_0328,United States,North America,2024-09-15,New,-05:00
+USR_0329,United Kingdom,Europe,04/12/2024,New,+00:00
+USR_0330,India,APAC,2024-10-28,New,+05:30
+USR_0331,GERMANY,Europe,2024-06-10,New,+01:00
+USR_0332,India,APAC,2024-07-17,New,+05:30
+USR_0333,Germany,Europe,26/08/2024,Returning,+01:00
+USR_0334,Canada,North America,2024-01-21,Returning,-05:00
+USR_0335,India,APAC,2024-12-29,New,+05:30
+USR_0336,United Kingdom,Europe,2024-02-19,Returning,+00:00
+USR_0337,India,APAC,2024-08-17,Returning,+05:30
+USR_0338,Germany,Europe,2024-11-23,Returning,+01:00
+USR_0339,India,APAC,2024-02-10,Returning,+05:30
+USR_0340,Australia,APAC,2025-05-12,New,+10:00
+USR_0341,India,APAC,2024-07-07,Returning,+05:30
+USR_0342,Australia,APAC,2024-01-08,New,+10:00
+USR_0343,Canada,North America,2024-11-25,New,-05:00
+USR_0344,United Kingdom,Europe,2024-10-05,New,+00:00
+USR_0345,GERMANY,Europe,2024-11-16,New,+01:00
+USR_0346,Germany,Europe,2025-01-10,New,+01:00
+USR_0347,Australia,APAC,2024-08-25,New,+10:00
+USR_0348,India,APAC,2025-02-17,Returning,+05:30
+USR_0349,United Kingdom,Europe,2024-07-04,New,+00:00
+USR_0350,India,APAC,2024-09-29,New,+05:30
+USR_0351,United Kingdom,Europe,2024-03-20,New,+00:00
+USR_0352,India,APAC,2024-11-05,New,+05:30
+USR_0353,United Kingdom,Europe,2024-05-10,New,+00:00
+USR_0354,United Kingdom,Europe,2024-12-14,New,+00:00
+USR_0355,United States,North America,2025-02-04,New,-05:00
+USR_0356,United States,North America,2025-03-05,Returning,-05:00
+USR_0357,Germany,Europe,09/04/2025,VIP,+01:00
+USR_0358,Germany,Europe,2024-03-02,Returning,+01:00
+USR_0359,United States,North America,2024-03-09,Returning,-05:00
+USR_0360,United Kingdom,Europe,2025-04-08,VIP,+00:00
+USR_0361,Australia,APAC,2024-07-09,VIP,+10:00
+USR_0362,India,APAC,2024-01-14,Returning,+05:30
+USR_0363,India,,2024-05-23,VIP,+05:30
+USR_0364,India,APAC,2025-02-22,VIP,+05:30
+USR_0365,United Kingdom,Europe,2024-06-26,Returning,+00:00
+USR_0366,United States,North America,2024-02-08,New,-05:00
+USR_0367,Germany,Europe,2024-12-27,New,+01:00
+USR_0368,United Kingdom,Europe,2024-04-07,New,+00:00
+USR_0369,United States,North America,2024-06-25,new ,-05:00
+USR_0370,Canada,North America,2024-01-02,Returning,-05:00
+USR_0371,Germany,Europe,2024-10-27,New,+01:00
+USR_0372,India,APAC,2024-08-10,Returning,+05:30
+USR_0373,United States,North America,2025-03-09,Returning,-05:00
+USR_0374,U.S.,North America,2024-06-16,Returning,-05:00
+USR_0375,India,APAC,2024-04-12,New,+05:30
+USR_0376,India,APAC,2024-03-23,New,+05:30
+USR_0377,Australia,APAC,2024-04-10,Returning,+10:00
+USR_0378,United States,North America,2024-08-13,Returning,-05:00
+USR_0379,United States,North America,2024-02-13,VIP,-05:00
+USR_0380,Germany,Europe,2024-07-20,VIP,+01:00
+USR_0381,United Kingdom,Europe,2025-03-03,VIP,+00:00
+USR_0382,Australia,APAC,2025-01-18,New,+10:00
+USR_0383,Germany,Europe,2024-11-14,New,+01:00
+USR_0384,United States,North America,,New,-05:00
+USR_0385,United States,North America,2025-01-25,Returning,-05:00
+USR_0386,Australia,APAC,2024-11-22,VIP,+10:00
+USR_0387,Germany,Europe,2025-03-07,New,+01:00
+USR_0388,Australia,APAC,2024-03-03,Returning,+10:00
+USR_0389,india,APAC,2025-02-13,New,+05:30
+USR_0390,canada ,North America,2024-05-27,New,-05:00
+USR_0391,United Kingdom,Europe,2025-01-01,New,+00:00
+USR_0392,India,APAC,2025-04-01,New,+05:30
+USR_0393,United Kingdom,Europe,2024-09-05,VIP,+00:00
+USR_0394,United Kingdom,Europe,2024-02-14,New,+00:00
+USR_0395,India,APAC,2024-07-04,Returning,+05:30
+USR_0396,United States,North America,2024-07-22,Returning,-05:00
+USR_0397,Canada,North America,2025-04-13,New,-05:00
+USR_0398,India,APAC,2025-04-16,New,+05:30
+USR_0399,United States,North America,2024-10-11,Returning,-05:00
+USR_0400,United States,North America,20/04/2025,New,-05:00
+USR_0401,United States,North America,06/08/2024,VIP,-05:00
+USR_0402,Australia,APAC,2024-07-24,New,+10:00
+USR_0403,Germany,Europe,2025-02-22,Returning,+01:00
+USR_0404,India,APAC,2024-11-29,Returning,+05:30
+USR_0405,Australia,APAC,2024-09-18,New,+10:00
+USR_0406,Canada,North America,2024-08-16,New,-05:00
+USR_0407,India,APAC,2024-12-18,VIP,+05:30
+USR_0408,Canada,North America,2025-01-11,New,-05:00
+USR_0409,India,APAC,2024-09-02,New,+05:30
+USR_0410,Australia,APAC,2024-01-16,New,+10:00
+USR_0411,United Kingdom,Europe,2024-02-20,New,+00:00
+USR_0412,United Kingdom,Europe,2024-03-13,Returning,+00:00
+USR_0413,India,APAC,2024-08-19,Returning,+05:30
+USR_0414,Canada,North America,2024-11-03,New,-05:00
+USR_0415,India,APAC,2025-02-05,Returning,+05:30
+USR_0416,India,APAC,2024-04-26,New,+05:30
+USR_0417,India,APAC,2025-01-28,New,+05:30
+USR_0418,Germany,Europe,2024-11-29,Returning,+01:00
+USR_0419,India,APAC,2024-01-26,VIP,+05:30
+USR_0420,AU,APAC,2024-06-24,New,+10:00
+USR_0421,United Kingdom,Europe,2024-05-31,New,+00:00
+USR_0422,India,APAC,2025-03-19,Returning,+05:30
+USR_0423,India,APAC,2025-04-05,Returning,+05:30
+USR_0424,India,APAC,2025-02-13,New,+05:30
+USR_0425,United Kingdom,Europe,2024-09-21,New,+00:00
+USR_0426,Canada,North America,2024-09-03,Returning,-05:00
+USR_0427,India,APAC,2024-06-04,New,+05:30
+USR_0428,Canada,North America,2025-01-21,New,-05:00
+USR_0429,India,APAC,2024-02-13,New,+05:30
+USR_0430,Canada,North America,2024-05-15,New,-05:00
+USR_0431,Australia,APAC,2024-03-08,New,+10:00
+USR_0432,Germany,Europe,2024-09-04,VIP,+01:00
+USR_0433,Germany,Europe,2024-05-29,Returning,+01:00
+USR_0434,Canada,North America,2024-04-08,Returning,-05:00
+USR_0435,India,APAC,2024-07-07,VIP,+05:30
+USR_0436,India,APAC,2025-03-06,New,+05:30
+USR_0437,India,APAC,2024-10-06,New,+05:30
+USR_0438,United States,North America,2025-02-15,VIP,-05:00
+USR_0439,Germany,Europe,2025-04-01,New,+01:00
+USR_0440,United Kingdom,Europe,2025-03-27,Returning,+00:00
+USR_0441,Canada,North America,2024-06-24,Returning,-05:00
+USR_0442,India,APAC,2025-03-14,New,+05:30
+USR_0443,Germany,Europe,2025-03-30,New,+01:00
+USR_0444,India,APAC,24/04/2025,New,+05:30
+USR_0445,India,APAC,2024-06-24,New,+05:30
+USR_0446,Germany,Europe,2024-04-24,New,+01:00
+USR_0447,Australia,APAC,2024-10-19,New,+10:00
+USR_0448,United Kingdom,Europe,2025-04-10,Returning,+00:00
+USR_0449,India,APAC,2025-03-26,VIP,+05:30
+USR_0450,United Kingdom,Europe,2024-10-12,Returning,+00:00
+USR_0451,India,APAC,2024-03-15,New,+05:30
+USR_0452,Canada,North America,2024-07-30,New,-05:00
+USR_0453,Germany,Europe,2024-12-23,New,+01:00
+USR_0454,India,APAC,2024-10-07,New,+05:30
+USR_0455,India,APAC,2024-06-21,VIP,+05:30
+USR_0456,India,APAC,2024-06-20,New,+05:30
+USR_0457,Australia,APAC,2024-01-30,New,+10:00
+USR_0458,United States,North America,2024-05-24,Returning,-05:00
+USR_0459,Germany,Europe,2024-11-30,New,+01:00
+USR_0460,United Kingdom,Europe,2024-04-30,New,+00:00
+USR_0461,United Kingdom,Europe,2025-05-11,New,+00:00
+USR_0462,India,APAC,2024-02-11,Returning,+05:30
+USR_0463,AU,APAC,,Returning,+10:00
+USR_0464,United States,North America,2024-09-05,New,-05:00
+USR_0465,United Kingdom,Europe,2025-02-20,VIP,+00:00
+USR_0466,Germany,Europe,2025-03-19,Returning,+01:00
+USR_0467,United Kingdom,Europe,,Returning,+00:00
+USR_0468,Australia,APAC,2024-11-11,New,+10:00
+USR_0469,India,APAC,2024-12-15,New,+05:30
+USR_0470,United States,North America,2024-09-17,VIP,-05:00
+USR_0471,U.S.,North America,2024-04-02,New,-05:00
+USR_0472,United States,North America,2024-08-02,Returning,-05:00
+USR_0473,India,APAC,2024-04-30,Returning,+05:30
+USR_0474,India,APAC,2024-08-20,New,+05:30
+USR_0475,India,APAC,2024-11-03,Returning,+05:30
+USR_0476,United States,North America,2024-04-14,VIP,-05:00
+USR_0477,U.S.,North America,2024-05-04,Returning,-05:00
+USR_0478,United Kingdom,Europe,2025-02-15,New,+00:00
+USR_0479,United Kingdom,Europe,2024-07-07,VIP,+00:00
+USR_0480,United States,North America,2024-04-09,Returning,-05:00
+USR_0481,United States,North America,2024-12-22,Returning,-05:00
+USR_0482,India,APAC,2024-12-24,Returning,+05:30
+USR_0483,United Kingdom,Europe,2025-02-17,Returning,+00:00
+USR_0484,United States,North America,2025-01-14,New,-05:00
+USR_0485,India,APAC,2025-05-10,New,+05:30
+USR_0486,United States,North America,2024-10-14,New,-05:00
+USR_0487,United States,North America,2024-05-23,Returning,-05:00
+USR_0488,India,APAC,2025-03-07,Returning,+05:30
+USR_0489,United Kingdom,Europe,2024-05-12,Returning,+00:00
+USR_0490,United Kingdom,Europe,2024-05-25,New,+00:00
+USR_0491,Germany,Europe,2025-02-18,Returning,+01:00
+USR_0492,United Kingdom,Europe,2025-03-16,VIP,+00:00
+USR_0493,United Kingdom,Europe,2024-06-18,New,+00:00
+USR_0494,United States,North America,2024-12-30,Returning,-05:00
+USR_0495,Germany,Europe,2025-04-06,Returning,+01:00
+USR_0496,United States,North America,2025-02-03,Returning,-05:00
+USR_0497,United States,North America,2024-01-03,New,-05:00
+USR_0498,United Kingdom,Europe,2024-11-28,Returning,+00:00
+USR_0499,United States,North America,2024-03-25,VIP,-05:00
+USR_0500,United States,North America,2025-02-27,Returning,-05:00
+USR_0501,Germany,Europe,2024-02-03,VIP,+01:00
+USR_0502,Canada,North America,2025-05-11,VIP,-05:00
+USR_0503,Australia,APAC,2024-03-29,New,+10:00
+USR_0504,United States,North America,2024-07-29,Returning,-05:00
+USR_0505,United States,North America,2024-04-27,New,-05:00
+USR_0506,Germany,Europe,2025-02-10,VIP,+01:00
+USR_0507,United States,North America,2024-07-15,New,-05:00
+USR_0508,Canada,North America,2025-01-07,New,-05:00
+USR_0509,United States,North America,2024-02-03,VIP,-05:00
+USR_0510,India,APAC,2024-08-14,New,+05:30
+USR_0511,India,APAC,2025-03-31,Returning,+05:30
+USR_0512,Canada,North America,2025-04-08,New,-05:00
+USR_0513,India,APAC,2024-04-14,VIP,+05:30
+USR_0514,India,APAC,2024-07-16,VIP,+05:30
+USR_0515,United States,North America,2024-07-23,New,-05:00
+USR_0516,India,APAC,2024-10-09,Returning,+05:30
+USR_0517,United States,North America,2024-09-25,New,-05:00
+USR_0518,Germany,Europe,2024-02-22,Returning,+01:00
+USR_0519,India,APAC,2025-01-16,Returning,+05:30
+USR_0520,Canada,North America,2024-04-22,Returning,-05:00
+USR_0521,canada ,North America,2024-06-06,New,-05:00
+USR_0522,United States,North America,2025-02-24,New,-05:00
+USR_0523,India,APAC,2024-12-10,Returning,+05:30
+USR_0524,United Kingdom,Europe,2024-07-17,Returning,+00:00
+USR_0525,India,APAC,2025-04-01,Returning,+05:30
+USR_0526,United States,North America,2024-07-16,New,-05:00
+USR_0527,Australia,APAC,2024-10-09,New,+10:00
+USR_0528,Australia,APAC,2024-05-02,VIP,+10:00
+USR_0529,Germany,Europe,2024-04-01,New,+01:00
+USR_0530,United States,North America,2024-09-02,New,-05:00
+USR_0531, uk ,Europe,2024-10-08, vip,+00:00
+USR_0532,Germany,Europe,2025-02-06,New,+01:00
+USR_0533,United States,North America,2024-07-14,Returning,-05:00
+USR_0534,United Kingdom,Europe,2025-03-23,New,+00:00
+USR_0535,India,APAC,2024-10-30,VIP,+05:30
+USR_0536,India,APAC,05/02/2024,Returning,+05:30
+USR_0537,United States,North America,2025-01-04,VIP,-05:00
+USR_0538,India,APAC,2024-10-14,New,+05:30
+USR_0539,India,APAC,2024-07-13,Returning,+05:30
+USR_0540,Canada,North America,2024-08-21,returning,-05:00
+USR_0541,Australia,APAC,2024-05-30,New,+10:00
+USR_0542,United Kingdom,Europe,2024-11-03,New,+00:00
+USR_0543,canada ,North America,2024-10-10,New,-05:00
+USR_0544,Australia,APAC,2024-08-11,VIP,+10:00
+USR_0545,India,APAC,2024-05-22,Returning,+05:30
+USR_0546,United States,North America,2024-07-18,Returning,-05:00
+USR_0547,United States,North America,2024-09-05,Returning,-05:00
+USR_0548,India,APAC,23/08/2024,Returning,+05:30
+USR_0549,Germany,Europe,2024-06-03,new ,+01:00
+USR_0550,United States,North America,2024-10-17,New,-05:00
+USR_0551,United States,North America,2024-04-23,Returning,-05:00
+USR_0552,India,APAC,2024-09-07,New,+05:30
+USR_0553,India,APAC,2024-03-01,VIP,+05:30
+USR_0554,Australia,APAC,,Returning,+10:00
+USR_0555,India,APAC,2025-01-26,New,+05:30
+USR_0556,India,APAC,2025-02-12,Returning,+05:30
+USR_0557,India,APAC,2024-12-13,New,+05:30
+USR_0558,United States,North America,2025-01-07,VIP,-05:00
+USR_0559,United Kingdom,Europe,2024-02-02,VIP,+00:00
+USR_0560,United States,North America,2024-06-19,VIP,-05:00
+USR_0561,India,APAC,2024-11-23,New,+05:30
+USR_0562,India,APAC,2025-02-04,New,+05:30
+USR_0563,Canada,North America,2024-10-18,New,-05:00
+USR_0564,United Kingdom,Europe,2025-03-02,New,+00:00
+USR_0565,United Kingdom,Europe,16/05/2024,New,+00:00
+USR_0566,United Kingdom,Europe,2024-03-17,New,+00:00
+USR_0567,Germany,Europe,2024-02-13,VIP,+01:00
+USR_0568,India,APAC,2024-10-18,New,+05:30
+USR_0569,United States,North America,2024-11-28,New,-05:00
+USR_0570,United States,North America,2024-05-22,Returning,-05:00
+USR_0571,United States,North America,2025-01-26,Returning,-05:00
+USR_0572,Canada,North America,2025-01-04,Returning,-05:00
+USR_0573,United States,North America,2024-06-29,Returning,-05:00
+USR_0574,Germany,Europe,2024-04-29,VIP,+01:00
+USR_0575,Canada,North America,2025-01-06,Returning,-05:00
+USR_0576,United States,North America,2024-12-01,returning,-05:00
+USR_0577,AU,APAC,2024-03-26,Returning,+10:00
+USR_0578,United Kingdom,Europe,2024-05-07,New,+00:00
+USR_0579,Canada,North America,2024-08-30,New,-05:00
+USR_0580,United States,North America,2024-09-12,New,-05:00
+USR_0581,United States,North America,2024-03-23,New,-05:00
+USR_0582,United States,North America,2025-04-19,Returning,-05:00
+USR_0583,India,APAC,2024-07-13,New,+05:30
+USR_0584,United States,North America,2024-07-09,New,-05:00
+USR_0585,Australia,APAC,2024-01-31,New,+10:00
+USR_0586,United Kingdom,Europe,2025-03-13,Returning,+00:00
+USR_0587,India,APAC,2024-04-27,New,+05:30
+USR_0588,United States,North America,2025-05-08,Returning,-05:00
+USR_0589,India,APAC,2024-09-05,returning,+05:30
+USR_0590,India,APAC,2025-03-13,New,+05:30
+USR_0591,Australia,APAC,2024-03-30,Returning,+10:00
+USR_0592,United States,North America,2024-03-23,New,-05:00
+USR_0593,United States,North America,2025-02-04,New,-05:00
+USR_0594,United Kingdom,Europe,2025-02-13,Returning,+00:00
+USR_0595,India,APAC,2024-09-28,VIP,+05:30
+USR_0596,India,APAC,2024-01-17,New,+05:30
+USR_0597,Germany,Europe,2025-04-16,Returning,+01:00
+USR_0598,United Kingdom,Europe,2024-07-15,New,+00:00
+USR_0599,Australia,APAC,2025-04-12,Returning,+10:00
+USR_0600,United Kingdom,Europe,2025-03-11,Returning,+00:00
+USR_0601,United States,North America,2025-03-01,Returning,-05:00
+USR_0602,Germany,Europe,2024-12-10,Returning,+01:00
+USR_0603,Australia,APAC,2024-12-02,new ,+10:00
+USR_0604,Germany,Europe,2024-09-23,Returning,+01:00
+USR_0605,Australia,APAC,2024-01-13,Returning,+10:00
+USR_0606,Germany,Europe,2024-07-12,Returning,+01:00
+USR_0607,Canada,North America,2024-12-31,New,-05:00
+USR_0608,India,APAC,2025-02-10,New,+05:30
+USR_0609,Germany,Europe,2024-10-06,New,+01:00
+USR_0610,United States,North America,2024-12-20,New,-05:00
+USR_0611,United Kingdom,Europe,2024-01-11,New,+00:00
+USR_0612,United Kingdom,Europe,2024-08-22,New,+00:00
+USR_0613,Australia,APAC,2024-09-10,Returning,+10:00
+USR_0614,Australia,APAC,2025-03-22,New,+10:00
+USR_0615,India,APAC,2024-06-04,Returning,+05:30
+USR_0616,Germany,Europe,2024-04-24,Returning,+01:00
+USR_0617,Germany,Europe,2024-06-25,Returning,+01:00
+USR_0618,United States,North America,2024-03-26,New,-05:00
+USR_0619,India,APAC,2024-10-06,Returning,+05:30
+USR_0620,India,APAC,2024-11-17,Returning,+05:30
+USR_0621,Germany,Europe,2025-02-04,VIP,+01:00
+USR_0622,United States,North America,2025-04-30,Returning,-05:00
+USR_0623,Australia,APAC,2024-02-06,Returning,+10:00
+USR_0624,United States,North America,2024-05-03,Returning,-05:00
+USR_0625,AU,APAC,2024-05-30,Returning,+10:00
+USR_0626,U.S.,North America,2024-05-04,New,-05:00
+USR_0627,Germany,Europe,2025-02-17,Returning,+01:00
+USR_0628,India,APAC,2024-03-10,Returning,+05:30
+USR_0629,United Kingdom,Europe,2024-01-15,VIP,+00:00
+USR_0630,Canada,North America,2025-03-06,Returning,-05:00
+USR_0631,Australia,APAC,2025-04-25,New,+10:00
+USR_0632,Canada,North America,2024-04-23,VIP,-05:00
+USR_0633,India,APAC,2024-06-15,New,+05:30
+USR_0634,United States,North America,2024-09-08,New,-05:00
+USR_0635,India,APAC,2024-09-19,New,+05:30
+USR_0636,India,APAC,2025-05-10,New,+05:30
+USR_0637,United Kingdom,Europe,2024-07-21,New,+00:00
+USR_0638,Germany,Europe,2024-01-07,New,+01:00
+USR_0639,Germany,Europe,2024-07-30,Returning,+01:00
+USR_0640,Canada,North America,2024-10-05,Returning,-05:00
+USR_0641,Germany,Europe,2024-09-15,New,+01:00
+USR_0642,Canada,North America,2024-09-13,Returning,-05:00
+USR_0643,India,APAC,2025-04-06,New,+05:30
+USR_0644,India,APAC,2025-02-07,VIP,+05:30
+USR_0645,United Kingdom,Europe,2024-05-05,New,+00:00
+USR_0646,Canada,North America,2024-06-26,Returning,-05:00
+USR_0647,India,APAC,2024-11-29,New,+05:30
+USR_0648,United States,North America,2024-07-24,Returning,-05:00
+USR_0649,United Kingdom,Europe,2024-08-02,New,+00:00
+USR_0650,India,APAC,2024-03-24,Returning,+05:30
+USR_0651,United States,North America,2024-05-07,New,-05:00
+USR_0652,Canada,North America,2025-01-05,VIP,-05:00
+USR_0653,United Kingdom,Europe,2025-02-25,Returning,+00:00
+USR_0654,India,APAC,2025-01-27,Returning,+05:30
+USR_0655,Canada,North America,2024-06-02,Returning,-05:00
+USR_0656,United States,North America,2024-03-09,VIP,-05:00
+USR_0657,Canada,North America,2024-03-20,New,-05:00
+USR_0658,India,APAC,2024-07-15,New,+05:30
+USR_0659,United Kingdom,Europe,2024-09-15,New,+00:00
+USR_0660,United States,North America,2025-03-22,New,-05:00
+USR_0661,India,APAC,2025-03-25,Returning,+05:30
+USR_0662,Canada,North America,2024-01-02,VIP,-05:00
+USR_0663,India,APAC,2024-12-19,VIP,+05:30
+USR_0664,India,APAC,2024-05-29,Returning,+05:30
+USR_0665,United States,North America,2024-04-08,Returning,-05:00
+USR_0666,Germany,Europe,2024-10-04,Returning,+01:00
+USR_0667,Canada,North America,2024-01-17,VIP,-05:00
+USR_0668,Australia,APAC,2024-06-16,New,+10:00
+USR_0669,India,APAC,2024-10-03,Returning,+05:30
+USR_0670,United States,North America,2024-05-16,Returning,-05:00
+USR_0671,India,APAC,2024-10-23,New,+05:30
+USR_0672,United Kingdom,Europe,2024-08-18,New,+00:00
+USR_0673,Australia,APAC,2025-02-03,VIP,+10:00
+USR_0674,Germany,Europe,2024-03-31,VIP,+01:00
+USR_0675,United Kingdom,Europe,2024-01-29,VIP,+00:00
+USR_0676,United States,North America,2024-09-21,Returning,-05:00
+USR_0677,Australia,APAC,2024-05-08,New,+10:00
+USR_0678,United States,North America,2024-12-19,New,-05:00
+USR_0679,India,APAC,2024-02-16,Returning,+05:30
+USR_0680,United States,North America,2024-10-14,Returning,-05:00
+USR_0681,India,APAC,2025-05-09,Returning,+05:30
+USR_0682,India,APAC,2024-02-16,Returning,+05:30
+USR_0683,India,APAC,2024-05-30,New,+05:30
+USR_0684,United States,North America,2025-02-26,Returning,-05:00
+USR_0685,United Kingdom,Europe,2024-09-23,New,+00:00
+USR_0686,United States,North America,2024-03-28,New,-05:00
+USR_0687,United States,North America,2024-04-16,New,-05:00
+USR_0688,Australia,APAC,2025-01-17,New,+10:00
+USR_0689,GERMANY,Europe,2025-03-06,Returning,+01:00
+USR_0690,U.S.,North America,2024-06-29,New,-05:00
+USR_0691,India,APAC,2024-08-24,New,+05:30
+USR_0692,Canada,North America,2025-01-26,Returning,-05:00
+USR_0693,India,APAC,2024-03-29,Returning,+05:30
+USR_0694,United States,North America,2024-04-13,New,-05:00
+USR_0695,AU,APAC,2025-01-22,New,+10:00
+USR_0696,United States,North America,2024-04-03,New,-05:00
+USR_0697,Germany,Europe,2025-01-20,Returning,+01:00
+USR_0698,United Kingdom,Europe,2024-09-05,New,+00:00
+USR_0699,United Kingdom,Europe,2025-05-10,New,+00:00
+USR_0700,India,APAC,2024-01-17,New,+05:30
+USR_0701,India,APAC,2025-04-17,Returning,+05:30
+USR_0702,United States,North America,22/04/2024,New,-05:00
+USR_0703,India,APAC,2024-01-18,Returning,+05:30
+USR_0704,Canada,North America,2024-12-28,New,-05:00
+USR_0705,India,APAC,2024-09-23,Returning,+05:30
+USR_0706,United Kingdom,Europe,2025-02-22,New,+00:00
+USR_0707,Germany,Europe,2024-02-24,New,+01:00
+USR_0708,Germany,Europe,2024-02-10,New,+01:00
+USR_0709,United States,North America,2024-10-10,Returning,-05:00
+USR_0710,United States,North America,2025-03-17,VIP,-05:00
+USR_0711,Australia,APAC,2024-07-21,New,+10:00
+USR_0712, uk ,Europe,2025-02-02,New,+00:00
+USR_0713,Canada,North America,2025-03-29,VIP,-05:00
+USR_0714,Australia,APAC,2025-03-10,Returning,+10:00
+USR_0715,Germany,Europe,2024-09-11,New,+01:00
+USR_0716,india,APAC,2024-12-15,New,+05:30
+USR_0717,United Kingdom,Europe,2024-09-19,returning,+00:00
+USR_0718,India,APAC,2024-12-03,Returning,+05:30
+USR_0719,United Kingdom,Europe,2024-10-10,Returning,+00:00
+USR_0720,Australia,APAC,2024-09-19, vip,+10:00
+USR_0721,United States,North America,2024-08-06,Returning,-05:00
+USR_0722,United States,North America,2024-11-22,New,-05:00
+USR_0723,India,APAC,2025-01-10,New,+05:30
+USR_0724,Australia,APAC,2025-04-04,New,+10:00
+USR_0725,India,APAC,2024-11-02,New,+05:30
+USR_0726,India,APAC,2024-02-20,New,+05:30
+USR_0727,India,APAC,2024-10-20,New,+05:30
+USR_0728,India,APAC,2024-06-06,Returning,+05:30
+USR_0729,United States,North America,2024-01-14,new ,-05:00
+USR_0730,United States,North America,2024-02-06,New,-05:00
+USR_0731,United States,North America,2024-10-22,Returning,-05:00
+USR_0732,India,APAC,2025-04-17,Returning,+05:30
+USR_0733,India,APAC,2024-09-09,Returning,+05:30
+USR_0734,United States,North America,2024-08-10,Returning,-05:00
+USR_0735,India,APAC,2024-02-14,returning,+05:30
+USR_0736,Germany,Europe,2024-12-03,New,+01:00
+USR_0737,India,APAC,2024-01-28,New,+05:30
+USR_0738,United States,North America,2025-02-24,Returning,-05:00
+USR_0739,United States,North America,2025-02-12,New,-05:00
+USR_0740,United States,North America,2025-05-10,New,-05:00
+USR_0741,India,APAC,,New,+05:30
+USR_0742,india,APAC,2024-03-21,New,+05:30
+USR_0743,Canada,North America,2024-05-29,New,-05:00
+USR_0744,India,APAC,2025-02-03,New,+05:30
+USR_0745,United States,North America,2024-04-19,Returning,-05:00
+USR_0746,United States,North America,2025-03-19,VIP,-05:00
+USR_0747,United States,North America,2024-03-18,New,-05:00
+USR_0748,United States,North America,2024-01-25,VIP,-05:00
+USR_0749,Germany,Europe,19/04/2024,New,+01:00
+USR_0750,Canada,North America,2025-01-12,VIP,-05:00
+USR_0751,India,APAC,2024-10-28,VIP,+05:30
+USR_0752,United States,North America,2024-06-26,New,-05:00
+USR_0753,India,APAC,2024-11-24,Returning,+05:30
+USR_0754,United States,North America,2024-11-20, vip,-05:00
+USR_0755,United Kingdom,Europe,2024-10-04,VIP,+00:00
+USR_0756,India,APAC,2024-09-14,VIP,+05:30
+USR_0757,United States,North America,2024-02-20,Returning,-05:00
+USR_0758,Australia,APAC,2024-05-09,New,+10:00
+USR_0759,India,APAC,2024-09-20,Returning,+05:30
+USR_0760,United States,North America,2024-03-08,Returning,-05:00
+USR_0761,Germany,Europe,2024-08-25,Returning,+01:00
+USR_0762,India,APAC,2024-02-28,New,+05:30
+USR_0763,India,APAC,2025-01-28,Returning,+05:30
+USR_0764,India,APAC,2024-02-21,New,+05:30
+USR_0765,Australia,APAC,2024-02-16,Returning,+10:00
+USR_0766,India,APAC,2024-11-14,New,+05:30
+USR_0767,India,APAC,2024-04-20,returning,+05:30
+USR_0768,india,APAC,2024-06-24,Returning,+05:30
+USR_0769,India,APAC,2024-06-06,New,+05:30
+USR_0770,United Kingdom,Europe,2024-04-18,Returning,+00:00
+USR_0771,India,APAC,2025-01-15,New,+05:30
+USR_0772,United Kingdom,Europe,2024-12-11,VIP,+00:00
+USR_0773,United Kingdom,Europe,2024-04-29,Returning,+00:00
+USR_0774,Canada,North America,2024-12-09,New,-05:00
+USR_0775,India,APAC,22/12/2024,New,+05:30
+USR_0776,Canada,North America,2024-09-26,New,-05:00
+USR_0777,United Kingdom,Europe,16/10/2024,New,+00:00
+USR_0778,India,APAC,2025-04-12,VIP,+05:30
+USR_0779,Germany,Europe,2024-08-14,Returning,+01:00
+USR_0780,Canada,North America,2024-07-11,New,-05:00
+USR_0781,India,APAC,2024-09-26,Returning,+05:30
+USR_0782,Australia,APAC,2025-02-21,New,+10:00
+USR_0783,United States,North America,2024-12-20,Returning,-05:00
+USR_0784,United Kingdom,Europe,2024-02-07,New,+00:00
+USR_0785,Australia,APAC,2024-08-17,Returning,+10:00
+USR_0786,United States,North America,2025-01-04,VIP,-05:00
+USR_0787,Canada,North America,2024-04-21,New,-05:00
+USR_0788,United States,North America,2025-05-09,Returning,-05:00
+USR_0789,Germany,,2025-02-08,VIP,+01:00
+USR_0790,United Kingdom,Europe,2025-02-27,New,+00:00
+USR_0791,India,APAC,2024-02-10,New,+05:30
+USR_0792,United States,North America,2024-10-16,Returning,-05:00
+USR_0793,United States,North America,2024-09-20,New,-05:00
+USR_0794,India,APAC,2024-11-09,New,+05:30
+USR_0795,India,APAC,2025-03-01,New,+05:30
+USR_0796,United States,North America,2024-06-25,Returning,-05:00
+USR_0797,India,APAC,2024-09-23,New,+05:30
+USR_0798,India,APAC,2024-12-05,New,+05:30
+USR_0799,Germany,Europe,2025-01-11,returning,+01:00
+USR_0800,Germany,Europe,20/01/2025,Returning,+01:00
+USR_0801,Germany,Europe,2024-06-17,Returning,+01:00
+USR_0802,United States,North America,2025-05-14,New,-05:00
+USR_0803,Canada,North America,2024-01-05,VIP,-05:00
+USR_0804,United Kingdom,Europe,2024-09-03,Returning,+00:00
+USR_0805,India,APAC,2024-10-31,New,+05:30
+USR_0806,India,APAC,2024-01-31,VIP,+05:30
+USR_0807,Germany,Europe,2024-08-13,Returning,+01:00
+USR_0808,India,APAC,2024-10-24,New,+05:30
+USR_0809,United States,North America,2024-10-30,New,-05:00
+USR_0810,Australia,APAC,2024-02-29,Returning,+10:00
+USR_0811,India,APAC,2024-05-18,New,+05:30
+USR_0812,India,APAC,2024-05-02,New,+05:30
+USR_0813,Australia,APAC,2024-11-15,New,+10:00
+USR_0814,United Kingdom,Europe,2024-06-13,New,+00:00
+USR_0815,India,APAC,2024-10-12,New,+05:30
+USR_0816,Canada,North America,2024-12-31,Returning,-05:00
+USR_0817,Canada,North America,2025-02-02,New,-05:00
+USR_0818,United States,North America,2024-04-01,New,-05:00
+USR_0819,United Kingdom,Europe,2025-03-27,Returning,+00:00
+USR_0820,India,APAC,2024-03-23,New,+05:30
+USR_0821,India,APAC,2024-01-11,Returning,+05:30
+USR_0822,United Kingdom,Europe,2024-01-23,New,+00:00
+USR_0823,India,APAC,2024-04-10,New,+05:30
+USR_0824,United Kingdom,Europe,2025-03-12,New,+00:00
+USR_0825,Canada,North America,2024-04-13,New,-05:00
+USR_0826,india,APAC,2024-12-12,New,+05:30
+USR_0827,United Kingdom,Europe,2024-07-28,Returning,+00:00
+USR_0828,India,APAC,2024-01-20,New,+05:30
+USR_0829,Canada,North America,2024-08-10,Returning,-05:00
+USR_0830,India,APAC,2024-01-15,Returning,+05:30
+USR_0831,United Kingdom,Europe,2024-08-26,New,+00:00
+USR_0832,United Kingdom,Europe,2024-10-06,Returning,+00:00
+USR_0833,United States,North America,2024-09-17,New,-05:00
+USR_0834,United Kingdom,Europe,2024-05-21,New,+00:00
+USR_0835,Germany,Europe,2025-01-18,New,+01:00
+USR_0836,United Kingdom,Europe,2024-10-25,Returning,+00:00
+USR_0837,Germany,Europe,07/05/2024,VIP,+01:00
+USR_0838,Australia,APAC,2024-08-05,New,+10:00
+USR_0839,United States,North America,2024-02-24,Returning,-05:00
+USR_0840,United States,North America,2025-04-06,Returning,-05:00
+USR_0841,India,APAC,2025-01-11,New,+05:30
+USR_0842,GERMANY,Europe,2024-05-23,Returning,+01:00
+USR_0843,United States,North America,2024-12-03,Returning,-05:00
+USR_0844,United States,North America,2024-12-05,VIP,-05:00
+USR_0845,India,APAC,2024-10-31,VIP,+05:30
+USR_0846,Canada,North America,2024-01-28,New,-05:00
+USR_0847,United States,North America,2025-03-15,New,-05:00
+USR_0848,United Kingdom,Europe,2025-04-22,Returning,+00:00
+USR_0849,India,APAC,2025-05-02,New,+05:30
+USR_0850,Australia,APAC,2025-05-05,New,+10:00
+USR_0851,India,APAC,2025-04-09,VIP,+05:30
+USR_0852,India,APAC,2025-01-04,New,+05:30
+USR_0853,Canada,North America,2024-01-29,New,-05:00
+USR_0854,Australia,APAC,2024-08-20,Returning,+10:00
+USR_0855,India,APAC,2024-05-02,New,+05:30
+USR_0856,United States,North America,2024-04-19,New,-05:00
+USR_0857,Germany,Europe,2025-02-19,VIP,+01:00
+USR_0858,Canada,North America,2025-02-10,New,-05:00
+USR_0859,United States,North America,2024-09-18,New,-05:00
+USR_0860,United States,North America,2025-01-03,New,-05:00
+USR_0861,Germany,Europe,2024-03-05,VIP,+01:00
+USR_0862,Germany,Europe,2024-04-20,New,+01:00
+USR_0863,Germany,Europe,2025-03-06,Returning,+01:00
+USR_0864,United Kingdom,Europe,2024-08-13,New,+00:00
+USR_0865,India,APAC,2024-09-30,New,+05:30
+USR_0866,Australia,APAC,2024-08-19,VIP,+10:00
+USR_0867,Canada,North America,2024-04-11,Returning,-05:00
+USR_0868,GERMANY,Europe,2025-02-17,VIP,+01:00
+USR_0869,India,APAC,2025-01-14,New,+05:30
+USR_0870,India,APAC,2024-12-07,Returning,+05:30
+USR_0871,Germany,Europe,2024-06-25,Returning,+01:00
+USR_0872,India,APAC,2024-11-17,New,+05:30
+USR_0873,Australia,APAC,2025-04-21,New,+10:00
+USR_0874,United States,North America,2024-11-20,returning,-05:00
+USR_0875,Germany,Europe,2024-09-04,New,+01:00
+USR_0876,Canada,North America,2024-05-15,Returning,-05:00
+USR_0877,United States,North America,2024-09-18,VIP,-05:00
+USR_0878,United States,North America,2024-07-04,New,-05:00
+USR_0879,United Kingdom,Europe,2024-11-01,New,+00:00
+USR_0880,United Kingdom,Europe,2024-01-23,New,+00:00
+USR_0881,United States,North America,2024-04-05,New,-05:00
+USR_0882,United Kingdom,Europe,2025-01-28,New,+00:00
+USR_0883,AU,APAC,2024-07-09,Returning,+10:00
+USR_0884,United States,North America,2024-08-04,New,-05:00
+USR_0885,India,APAC,2024-09-28,Returning,+05:30
+USR_0886,United States,North America,2024-08-07,New,-05:00
+USR_0887,United States,North America,2025-01-14,New,-05:00
+USR_0888,India,APAC,2024-05-02,New,+05:30
+USR_0889,India,APAC,2025-01-14,Returning,+05:30
+USR_0890,United Kingdom,Europe,2024-04-14,New,+00:00
+USR_0891,U.S.,North America,2024-07-04,New,-05:00
+USR_0892,Australia,APAC,2024-10-20,Returning,+10:00
+USR_0893,India,APAC,2025-03-18,Returning,+05:30
+USR_0894,India,APAC,2024-04-26,New,+05:30
+USR_0895,Germany,Europe,2024-10-20,VIP,+01:00
+USR_0896,Canada,North America,2024-02-02,New,-05:00
+USR_0897,India,APAC,2024-02-07,New,+05:30
+USR_0898,India,APAC,2025-01-18,Returning,+05:30
+USR_0899,India,APAC,2024-12-25,New,+05:30
+USR_0900,United States,North America,2024-07-07,New,-05:00
+USR_0901,U.S.,North America,2024-11-07,Returning,-05:00
+USR_0902,India,APAC,2024-07-09,New,+05:30
+USR_0903,India,APAC,18/05/2024,Returning,+05:30
+USR_0904,U.S.,North America,2024-08-03,VIP,-05:00
+USR_0905,Australia,APAC,2024-06-04,Returning,+10:00
+USR_0906,United Kingdom,Europe,2025-02-11,Returning,+00:00
+USR_0907,United States,North America,2024-07-24,Returning,-05:00
+USR_0908,India,APAC,2024-06-09,VIP,+05:30
+USR_0909,India,APAC,2024-09-25,New,+05:30
+USR_0910,India,APAC,2025-01-14,New,+05:30
+USR_0911,Germany,Europe,2024-05-16,Returning,+01:00
+USR_0912,Canada,North America,2025-04-14,Returning,-05:00
+USR_0913,Australia,APAC,2024-08-19,New,+10:00
+USR_0914,AU,,2024-11-26,Returning,+10:00
+USR_0915,Australia,APAC,2025-04-23,New,+10:00
+USR_0916,Australia,APAC,2024-08-03,VIP,+10:00
+USR_0917,India,APAC,2024-04-09,New,+05:30
+USR_0918,India,APAC,2025-01-08,New,+05:30
+USR_0919,United States,North America,2024-01-04,New,-05:00
+USR_0920,United Kingdom,,2024-08-16,New,+00:00
+USR_0921,India,APAC,2025-05-04,New,+05:30
+USR_0922,Canada,North America,2024-07-26,New,-05:00
+USR_0923,United Kingdom,Europe,2024-12-08,New,+00:00
+USR_0924,United States,North America,2024-09-19,New,-05:00
+USR_0925,India,APAC,2024-04-17,New,+05:30
+USR_0926,India,APAC,2024-06-07,New,+05:30
+USR_0927,India,APAC,2024-09-18,new ,+05:30
+USR_0928,Canada,North America,2024-02-22,new ,-05:00
+USR_0929,United Kingdom,Europe,2024-07-26,New,+00:00
+USR_0930,Germany,Europe,2024-07-26,New,+01:00
+USR_0931,India,APAC,2025-02-21,New,+05:30
+USR_0932,United States,North America,2024-03-02,Returning,-05:00
+USR_0933,United States,North America,2025-02-25,VIP,-05:00
+USR_0934,Germany,Europe,2024-07-24,VIP,+01:00
+USR_0935,Germany,Europe,2024-11-21,Returning,+01:00
+USR_0936,India,,2024-10-05,Returning,+05:30
+USR_0937,Australia,APAC,2024-05-29,New,+10:00
+USR_0938,India,APAC,2025-04-10,Returning,+05:30
+USR_0939,Canada,North America,2024-04-22,Returning,-05:00
+USR_0940,India,APAC,2024-01-19,Returning,+05:30
+USR_0941,India,APAC,2025-01-10,VIP,+05:30
+USR_0942,Canada,North America,2024-11-06,New,-05:00
+USR_0943,India,APAC,2025-03-21,Returning,+05:30
+USR_0944,United States,North America,2024-08-16,Returning,-05:00
+USR_0945,United States,North America,09/01/2024,New,-05:00
+USR_0946,India,APAC,2024-01-11,VIP,+05:30
+USR_0947,Germany,Europe,2024-08-04,New,+01:00
+USR_0948,Canada,North America,2024-05-04,VIP,-05:00
+USR_0949,Canada,North America,2025-04-06,Returning,-05:00
+USR_0950,United States,North America,2024-02-29,New,-05:00
+USR_0951,United States,North America,2025-03-16,Returning,-05:00
+USR_0952,India,APAC,2024-04-18,New,+05:30
+USR_0953,India,APAC,2024-02-29,Returning,+05:30
+USR_0954,India,APAC,2024-05-17,Returning,+05:30
+USR_0955,Australia,APAC,2024-03-13,Returning,+10:00
+USR_0956,Canada,North America,2024-07-19,Returning,-05:00
+USR_0957,Germany,Europe,14/06/2024,New,+01:00
+USR_0958,United States,North America,2024-09-21,New,-05:00
+USR_0959,United States,North America,2024-09-25,New,-05:00
+USR_0960,U.S.,North America,2024-01-01,New,-05:00
+USR_0961,United States,North America,03/03/2024,New,-05:00
+USR_0962,United States,North America,2024-03-21,New,-05:00
+USR_0963,India,APAC,2024-04-07,new ,+05:30
+USR_0964,India,APAC,2024-02-16,New,+05:30
+USR_0965,Australia,APAC,2024-06-06,VIP,+10:00
+USR_0966,United States,North America,2024-10-01,New,-05:00
+USR_0967,Australia,APAC,2024-06-03,VIP,+10:00
+USR_0968,India,APAC,2024-06-13,New,+05:30
+USR_0969,United Kingdom,Europe,2024-08-22,New,+00:00
+USR_0970,India,APAC,2024-10-01,Returning,+05:30
+USR_0971,India,APAC,2024-06-14,New,+05:30
+USR_0972,India,APAC,2024-04-20,New,+05:30
+USR_0973,India,APAC,2024-07-23,Returning,+05:30
+USR_0974,Australia,APAC,2024-01-13,New,+10:00
+USR_0975,United States,North America,2024-09-03,new ,-05:00
+USR_0976,United Kingdom,Europe,2025-04-15,Returning,+00:00
+USR_0977,United States,North America,2024-07-17,New,-05:00
+USR_0978,United States,North America,2024-02-24,Returning,-05:00
+USR_0979,United States,North America,2024-12-19,New,-05:00
+USR_0980,India,APAC,2024-03-04,VIP,+05:30
+USR_0981,Australia,APAC,2024-04-06,Returning,+10:00
+USR_0982,Canada,North America,2024-03-14,VIP,-05:00
+USR_0983,Germany,,2025-03-17,Returning,+01:00
+USR_0984,United States,North America,2025-05-05,New,-05:00
+USR_0985,India,APAC,2024-10-11,Returning,+05:30
+USR_0986,Australia,APAC,2024-11-04,New,+10:00
+USR_0987,United States,North America,2024-11-18,Returning,-05:00
+USR_0988,India,APAC,2024-11-01,Returning,+05:30
+USR_0989,United States,North America,2024-09-29,New,-05:00
+USR_0990,Germany,Europe,2025-05-08,VIP,+01:00
+USR_0991,United Kingdom,Europe,2025-01-01,New,+00:00
+USR_0992,Germany,Europe,2024-02-14,Returning,+01:00
+USR_0993,Germany,Europe,2024-07-14,Returning,+01:00
+USR_0994,India,APAC,2025-05-02,New,+05:30
+USR_0995,Australia,APAC,2024-07-20,Returning,+10:00
+USR_0996,United States,North America,2024-04-12,Returning,-05:00
+USR_0997,United Kingdom,Europe,2025-03-10,New,+00:00
+USR_0998,India,APAC,2024-11-07,Returning,+05:30
+USR_0999,Australia,APAC,2024-10-08,New,+10:00
+USR_1000,India,APAC,2024-07-29,Returning,+05:30
+USR_1001,India,APAC,2024-03-03,New,+05:30
+USR_1002,United States,North America,2024-07-10,VIP,-05:00
+USR_1003,India,APAC,2024-08-06,VIP,+05:30
+USR_1004,India,APAC,2025-04-10,New,+05:30
+USR_1005,United Kingdom,Europe,2024-06-02,New,+00:00
+USR_1006,United States,North America,2024-03-15,Returning,-05:00
+USR_1007,Australia,APAC,2024-08-01,returning,+10:00
+USR_1008,United States,North America,,New,-05:00
+USR_1009,Germany,Europe,2024-08-29,New,+01:00
+USR_1010,United States,North America,2024-07-08,New,-05:00
+USR_1011,United Kingdom,Europe,2024-11-29,VIP,+00:00
+USR_1012,United Kingdom,Europe,2024-11-20,New,+00:00
+USR_1013,United States,North America,2024-05-29,VIP,-05:00
+USR_1014,Australia,APAC,2025-04-28,Returning,+10:00
+USR_1015,United States,North America,2024-10-23,VIP,-05:00
+USR_1016,India,APAC,2024-01-29,New,+05:30
+USR_1017,United Kingdom,Europe,2024-07-22,New,+00:00
+USR_1018,Canada,North America,2025-04-06,VIP,-05:00
+USR_1019,India,APAC,2024-07-15,VIP,+05:30
+USR_1020,United States,North America,2024-10-10,New,-05:00
+USR_1021,Canada,North America,2024-11-02,New,-05:00
+USR_1022,Germany,Europe,2024-12-18,New,+01:00
+USR_1023,Australia,APAC,2025-03-12,New,+10:00
+USR_1024,United States,North America,2024-03-15,New,-05:00
+USR_1025,United Kingdom,Europe,2024-09-15,VIP,+00:00
+USR_1026,United States,North America,2024-09-23,New,-05:00
+USR_1027,Australia,APAC,2024-03-17,returning,+10:00
+USR_1028,United States,North America,2024-12-02,New,-05:00
+USR_1029,Germany,Europe,2024-02-29,New,+01:00
+USR_1030,United States,North America,2024-08-16,Returning,-05:00
+USR_1031,United Kingdom,Europe,2024-06-14,New,+00:00
+USR_1032,Germany,Europe,2024-03-18,Returning,+01:00
+USR_1033,United States,North America,2025-02-15,New,-05:00
+USR_1034,Australia,APAC,,VIP,+10:00
+USR_1035,United States,North America,2024-05-07,Returning,-05:00
+USR_1036,United Kingdom,Europe,2025-03-03,VIP,+00:00
+USR_1037,United States,North America,2025-03-14,New,-05:00
+USR_1038,United States,North America,2024-01-18,New,-05:00
+USR_1039,United States,North America,2024-05-18,New,-05:00
+USR_1040,india,APAC,2024-12-20,Returning,+05:30
+USR_1041,India,APAC,2025-01-24,New,+05:30
+USR_1042,United Kingdom,Europe,2025-05-14,New,+00:00
+USR_1043,United Kingdom,Europe,2024-10-04,New,+00:00
+USR_1044,United Kingdom,Europe,2024-01-04,New,+00:00
+USR_1045,India,APAC,2025-03-12,new ,+05:30
+USR_1046,United States,North America,2024-03-21,New,-05:00
+USR_1047,India,APAC,2024-03-01,New,+05:30
+USR_1048,Germany,Europe,2024-12-03,Returning,+01:00
+USR_1049,canada ,North America,2024-10-28,New,-05:00
+USR_1050,India,APAC,2024-01-30,New,+05:30
+USR_1051,United Kingdom,Europe,2024-03-25,Returning,+00:00
+USR_1052,India,APAC,2024-10-21,Returning,+05:30
+USR_1053,India,APAC,2024-05-07,New,+05:30
+USR_1054,India,APAC,2024-12-08,Returning,+05:30
+USR_1055,India,APAC,2024-07-24,VIP,+05:30
+USR_1056,United Kingdom,Europe,2024-10-21,Returning,+00:00
+USR_1057,Australia,APAC,2024-08-25,VIP,+10:00
+USR_1058,India,APAC,2024-07-01,Returning,+05:30
+USR_1059,United States,North America,2024-06-20,New,-05:00
+USR_1060,Germany,Europe,2024-12-14,New,+01:00
+USR_1061,Australia,APAC,2024-09-14,Returning,+10:00
+USR_1062,United Kingdom,Europe,2024-10-24,VIP,+00:00
+USR_1063,India,APAC,2024-10-15,New,+05:30
+USR_1064,United Kingdom,Europe,2024-04-13,New,+00:00
+USR_1065,United States,North America,2025-04-01,Returning,-05:00
+USR_1066,Australia,APAC,2024-10-08,New,+10:00
+USR_1067,United States,North America,2024-12-25,Returning,-05:00
+USR_1068,United Kingdom,Europe,2025-03-16,Returning,+00:00
+USR_1069,India,APAC,2025-04-07,Returning,+05:30
+USR_1070,United States,North America,2024-11-29,VIP,-05:00
+USR_1071,Canada,North America,2025-01-28,Returning,-05:00
+USR_1072,United Kingdom,Europe,2024-08-23,Returning,+00:00
+USR_1073,United States,North America,2025-01-03,Returning,-05:00
+USR_1074,Australia,APAC,,Returning,+10:00
+USR_1075,Canada,North America,2024-12-21,VIP,-05:00
+USR_1076,United States,North America,2024-02-12,New,-05:00
+USR_1077,United States,North America,2025-04-02,Returning,-05:00
+USR_1078,United States,North America,2024-05-02,New,-05:00
+USR_1079,United Kingdom,Europe,2024-11-24, vip,+00:00
+USR_1080,United States,North America,2024-01-06,Returning,-05:00
+USR_1081,India,APAC,2024-03-18,New,+05:30
+USR_1082,Australia,APAC,2025-05-08,New,+10:00
+USR_1083,Australia,APAC,2025-02-20,New,+10:00
+USR_1084,Canada,North America,,Returning,-05:00
+USR_1085,Australia,APAC,2024-03-06,New,+10:00
+USR_1086,Germany,Europe,2025-02-11,New,+01:00
+USR_1087,Germany,Europe,2025-05-10,VIP,+01:00
+USR_1088,Germany,Europe,2024-03-25,Returning,+01:00
+USR_1089,United States,North America,2024-11-27,New,-05:00
+USR_1090,United States,North America,2024-05-21,New,-05:00
+USR_1091,India,APAC,2025-01-07,VIP,+05:30
+USR_1092,United Kingdom,Europe,2024-07-28,Returning,+00:00
+USR_1093,India,APAC,2024-03-03,Returning,+05:30
+USR_1094,India,APAC,2024-06-11,New,+05:30
+USR_1095,United Kingdom,Europe,2024-09-26,New,+00:00
+USR_1096,United States,North America,03/02/2025,New,-05:00
+USR_1097,India,APAC,2024-01-11,Returning,+05:30
+USR_1098,Canada,North America,2025-04-23,New,-05:00
+USR_1099,Canada,North America,2024-11-20,New,-05:00
+USR_1100,India,APAC,2025-03-13,Returning,+05:30
+USR_1101,India,APAC,2025-04-10,VIP,+05:30
+USR_1102,United States,North America,2024-03-17,Returning,-05:00
+USR_1103,Germany,Europe,2024-02-16,New,+01:00
+USR_1104,Canada,North America,2025-01-23,Returning,-05:00
+USR_1105,India,APAC,2024-04-03,New,+05:30
+USR_1106,Germany,Europe,2024-03-14,New,+01:00
+USR_1107,India,APAC,2024-08-22,Returning,+05:30
+USR_1108,United States,North America,2025-04-01,New,-05:00
+USR_1109,Australia,APAC,2025-02-01,Returning,+10:00
+USR_1110,India,APAC,2024-09-15,VIP,+05:30
+USR_1111,India,APAC,2024-04-08,VIP,+05:30
+USR_1112,United States,North America,2024-06-17,New,-05:00
+USR_1113,United Kingdom,Europe,2024-12-10,New,+00:00
+USR_1114,Australia,APAC,2024-03-19,New,+10:00
+USR_1115,Australia,APAC,2024-09-19,New,+10:00
+USR_1116,India,APAC,2024-01-06,New,+05:30
+USR_1117,India,APAC,2024-06-11,New,+05:30
+USR_1118,Germany,Europe,2024-05-03,Returning,+01:00
+USR_1119,India,APAC,2024-12-06,Returning,+05:30
+USR_1120,Canada,North America,2025-04-02,VIP,-05:00
+USR_1121,United Kingdom,Europe,2024-03-14,New,+00:00
+USR_1122,India,APAC,2025-02-02,New,+05:30
+USR_1123,Canada,North America,2024-11-23,New,-05:00
+USR_1124,India,APAC,2025-04-29,New,+05:30
+USR_1125,United States,North America,2025-03-31,New,-05:00
+USR_1126,United Kingdom,Europe,2024-02-20,VIP,+00:00
+USR_1127,United States,North America,,New,-05:00
+USR_1128, uk ,Europe,2024-10-23,New,+00:00
+USR_1129,United Kingdom,Europe,2024-02-26,Returning,+00:00
+USR_1130,Australia,APAC,2024-05-08,Returning,+10:00
+USR_1131,Australia,APAC,2025-04-08,Returning,+10:00
+USR_1132,United States,North America,2024-09-28,New,-05:00
+USR_1133,India,APAC,2024-06-18,Returning,+05:30
+USR_1134,Germany,Europe,2024-06-09,New,+01:00
+USR_1135,Australia,APAC,2025-02-22,New,+10:00
+USR_1136,United States,North America,2024-05-21,Returning,-05:00
+USR_1137,United States,North America,2024-03-20,VIP,-05:00
+USR_1138,United States,North America,2024-10-13,New,-05:00
+USR_1139,India,APAC,2025-05-11,Returning,+05:30
+USR_1140,United Kingdom,Europe,2024-04-01,new ,+00:00
+USR_1141,United States,North America,2024-05-07,New,-05:00
+USR_1142,Germany,Europe,2024-08-22,New,+01:00
+USR_1143,Canada,North America,2024-04-09,Returning,-05:00
+USR_1144,Canada,North America,2024-11-21,New,-05:00
+USR_1145,United States,North America,,Returning,-05:00
+USR_1146,United States,North America,2024-03-05,New,-05:00
+USR_1147,Germany,Europe,2024-05-10,VIP,+01:00
+USR_1148,Canada,North America,2025-04-10,Returning,-05:00
+USR_1149,United States,North America,2025-04-12,New,-05:00
+USR_1150,Canada,North America,2024-09-09,New,-05:00
+USR_1151,India,APAC,2024-07-19,New,+05:30
+USR_1152,Canada,North America,2025-02-13,Returning,-05:00
+USR_1153,India,APAC,2024-04-07,New,+05:30
+USR_1154,India,APAC,2024-11-22,Returning,+05:30
+USR_1155,United States,North America,2024-12-06,New,-05:00
+USR_1156,India,APAC,2024-12-21,Returning,+05:30
+USR_1157,India,APAC,2024-04-18,Returning,+05:30
+USR_1158,India,APAC,2024-12-24,Returning,+05:30
+USR_1159,United States,North America,2024-11-01,VIP,-05:00
+USR_1160,Germany,Europe,2025-03-13,New,+01:00
+USR_1161,India,APAC,2024-03-28,Returning,+05:30
+USR_1162,United Kingdom,Europe,2024-11-02,New,+00:00
+USR_1163,Canada,North America,2025-02-18,New,-05:00
+USR_1164,India,APAC,2024-05-19,VIP,+05:30
+USR_1165,India,APAC,2025-01-06,Returning,+05:30
+USR_1166,Canada,North America,2024-02-19,Returning,-05:00
+USR_1167,Canada,North America,2024-12-25,New,-05:00
+USR_1168,United States,North America,2024-10-30,New,-05:00
+USR_1169,Canada,North America,2024-04-06,New,-05:00
+USR_1170,India,APAC,2024-02-03,Returning,+05:30
+USR_1171,United States,North America,2025-01-07,New,-05:00
+USR_1172,Germany,Europe,2024-04-30,New,+01:00
+USR_1173,India,APAC,2024-09-05,New,+05:30
+USR_1174,Germany,Europe,2024-01-31,New,+01:00
+USR_1175,United States,North America,2025-04-26,New,-05:00
+USR_1176,Germany,Europe,2024-10-01,New,+01:00
+USR_1177,United States,North America,2025-04-10,VIP,-05:00
+USR_1178,United States,North America,2024-03-21,Returning,-05:00
+USR_1179,India,APAC,2024-04-12,New,+05:30
+USR_1180,India,APAC,2024-11-01,Returning,+05:30
+USR_1181,Germany,Europe,2024-10-29,Returning,+01:00
+USR_1182,India,APAC,2025-01-30,New,+05:30
+USR_1183,India,APAC,2025-04-09,New,+05:30
+USR_1184,India,APAC,2025-02-14,New,+05:30
+USR_1185,India,APAC,2024-03-11,New,+05:30
+USR_1186,Canada,North America,03/06/2024,Returning,-05:00
+USR_1187,United States,North America,01/04/2025,VIP,-05:00
+USR_1188,Australia,APAC,2024-10-01,New,+10:00
+USR_1189,India,APAC,2025-03-09,Returning,+05:30
+USR_1190,United Kingdom,Europe,2024-10-08,New,+00:00
+USR_1191,United States,North America,2024-01-25,Returning,-05:00
+USR_1192,United States,North America,2024-08-24,Returning,-05:00
+USR_1193,Canada,North America,2025-02-16,New,-05:00
+USR_1194,Australia,APAC,2024-11-23,New,+10:00
+USR_1195,Canada,North America,2024-03-07,Returning,-05:00
+USR_1196,India,APAC,2024-04-15,VIP,+05:30
+USR_1197,India,APAC,2025-03-03,New,+05:30
+USR_1198,United Kingdom,Europe,2025-05-04,New,+00:00
+USR_1199,india,APAC,2025-01-11,New,+05:30
+USR_1200,Germany,Europe,2024-02-19,Returning,+01:00
+USR_1179,India,APAC,2024-04-12,New,+05:30
+USR_0866,Australia,APAC,2024-08-19,VIP,+10:00
+USR_0102,Germany,Europe,2024-11-24,Returning,+01:00
+USR_0440,United Kingdom,Europe,2025-03-27,Returning,+00:00
+USR_0059,India,APAC,2024-05-11,Returning,+05:30
+USR_1121,United Kingdom,Europe,2024-03-14,New,+00:00
+USR_0324,United States,North America,2024-12-05,Returning,-05:00
+USR_0975,United States,North America,2024-09-03,new ,-05:00
+USR_0412,United Kingdom,Europe,2024-03-13,Returning,+00:00
+USR_0856,United States,North America,2024-04-19,New,-05:00
+USR_0821,India,APAC,2024-01-11,Returning,+05:30
+USR_0045,Canada,North America,2025-01-10,New,-05:00
+USR_0050,India,APAC,2025-03-26,VIP,+05:30
+USR_0850,Australia,APAC,2025-05-05,New,+10:00
+USR_0241,Canada,North America,2024-06-24,New,-05:00

@@ -1,0 +1,7 @@
+traffic_source_name,channel_group,human_sessions,avg_duration_sec,bounce_rate_pct,conversions,conversion_rate_pct,revenue_usd,channel_tier
+Organic Search,Organic,1482,130.6,47.03,142,9.58,15808.0,High Converting
+Email,Owned/CRM,624,192.2,33.17,110,17.63,12670.0,High Converting
+Paid Search,Paid,1061,137.5,45.24,109,10.27,12431.0,High Converting
+Direct,Direct,754,122.2,49.87,56,7.43,5754.0,Medium Converting
+Social Media,Social,926,64.7,64.47,27,2.92,2913.0,Needs Optimization
+Referral,Referral,327,97.3,55.66,19,5.81,2301.0,Medium Converting

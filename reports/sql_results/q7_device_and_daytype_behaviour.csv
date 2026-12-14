@@ -1,0 +1,7 @@
+device_type,day_type,human_sessions,avg_pages_per_session,avg_duration_sec,bounce_rate_pct,conversion_rate_pct
+Desktop,Weekday,1924,2.19,132.1,45.63,9.88
+Desktop,Weekend,776,2.19,135.0,44.85,8.25
+Mobile,Weekday,1492,2.02,114.0,54.36,8.38
+Mobile,Weekend,594,2.02,110.1,54.21,7.41
+Tablet,Weekday,269,2.21,129.3,43.49,10.41
+Tablet,Weekend,119,2.11,118.6,52.94,10.08

@@ -1,0 +1,11 @@
+page_id,page_url,page_category,funnel_step,human_page_views,unique_human_sessions,avg_time_on_page_sec,attributed_revenue_usd
+PG_01,/,Landing,1,2457,2456,49.4,0.0
+PG_02,/products,Catalog,1,1530,1458,54.0,0.0
+PG_09,/blog,Content,1,1093,1045,58.7,0.0
+PG_06,/cart,Funnel_Cart,3,1090,1090,72.5,0.0
+PG_03,/products/analytics-pro,Product,2,972,972,119.8,0.0
+PG_04,/products/cloud-sync,Product,2,782,782,120.1,0.0
+PG_05,/pricing,Pricing,2,719,682,103.4,0.0
+PG_07,/checkout,Funnel_Checkout,4,673,673,109.5,0.0
+PG_10,/blog/web-analytics-guide,Content,1,615,615,51.6,0.0
+PG_08,/order-confirmation,Conversion,5,463,463,51.4,51877.0

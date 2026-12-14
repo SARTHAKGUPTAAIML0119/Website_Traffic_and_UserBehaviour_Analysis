@@ -1,0 +1,41 @@
+event_id,user_id,page_id,event_timestamp,event_type,traffic_source,device_type,user_agent,time_on_page_sec,revenue_usd,quarantine_reason
+EVT_000458,,PG_03,2025-01-11T19:53:33+05:30,product_view,Email,Desktop,Mozilla/5.0 (X11; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0,102.0,0.0,missing_or_unknown_user_id
+EVT_001515,,PG_02,2025-02-25T09:40:04-05:00,page_view,Organic Search,Desktop,Mozilla/5.0 (Linux; Android 14; Pixel 8) Chrome/124.0.0.0 Mobile,44.0,0.0,missing_or_unknown_user_id
+EVT_001555,,PG_02,2025-02-08T08:39:27-05:00,page_view,Social Media,Mobile,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/605.1.15,108.0,0.0,missing_or_unknown_user_id
+EVT_002679,,PG_03,2025-03-26T18:49:50+01:00,product_view,Direct,Desktop,Mozilla/5.0 (X11; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0,39.0,0.0,missing_or_unknown_user_id
+EVT_004424,,PG_04,2025-04-02T14:00:20+05:30,product_view,Email,Desktop,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/605.1.15,112.0,0.0,missing_or_unknown_user_id
+EVT_005445,,PG_06,2025-05-14T12:55:19+05:30,add_to_cart,Email,Mobile,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/605.1.15,32.0,0.0,missing_or_unknown_user_id
+EVT_006283,,PG_03,2025-06-06T06:19:03+00:00,product_view,Organic Search,Desktop,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0,122.0,0.0,missing_or_unknown_user_id
+EVT_007530,,PG_09,2025-06-17T14:28:50-05:00,page_view,Social Media,Desktop,HeadlessChrome/120.0.6099.109,3.0,0.0,missing_or_unknown_user_id
+EVT_007819,,PG_10,2025-07-08T11:33:43+05:30,page_view,Organic Search,Desktop,Mozilla/5.0 (compatible; Bingbot/2.0; +http://www.bing.com/bingbot.htm),1.0,0.0,missing_or_unknown_user_id
+EVT_008260,,PG_07,2025-07-21T13:59:46+05:30,begin_checkout,Email,Desktop,Mozilla/5.0 (X11; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0,135.0,0.0,missing_or_unknown_user_id
+EVT_008984,,PG_05,2025-08-09T14:02:45+00:00,product_view,Organic Search,Desktop,Mozilla/5.0 (Linux; Android 14; Pixel 8) Chrome/124.0.0.0 Mobile,183.0,0.0,missing_or_unknown_user_id
+EVT_009382,,PG_01,2025-08-27T16:19:08+05:30,page_view,Social Media,Tablet,Mozilla/5.0 (Linux; Android 14; Pixel 8) Chrome/124.0.0.0 Mobile,18.0,0.0,missing_or_unknown_user_id
+EVT_009397,,PG_06,2025-08-05T07:31:01-05:00,add_to_cart,Organic Search,Desktop,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0,69.0,0.0,missing_or_unknown_user_id
+EVT_010472,,PG_09,2025-09-15T09:40:58+00:00,page_view,Email,Desktop,python-requests/2.31.0,3.0,0.0,missing_or_unknown_user_id
+EVT_010715,,PG_06,2025-09-30T05:01:15-05:00,add_to_cart,Email,Mobile,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/605.1.15,30.0,0.0,missing_or_unknown_user_id
+EVT_010903,,PG_07,2025-09-28T02:20:52+05:30,begin_checkout,Email,Desktop,Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) Mobile/15E148,154.0,0.0,missing_or_unknown_user_id
+EVT_012051,,PG_02,2025-10-13T14:47:19-05:00,page_view,Paid Search,Mobile,Mozilla/5.0 (Linux; Android 14; Pixel 8) Chrome/124.0.0.0 Mobile,42.0,0.0,missing_or_unknown_user_id
+EVT_013391,,PG_05,2025-10-28T05:46:22+05:30,product_view,Email,Desktop,Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) Mobile/15E148,69.0,0.0,missing_or_unknown_user_id
+EVT_014402,,PG_12,2025-11-22T21:24:23-05:00,page_view,Organic Search,Desktop,Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) Mobile/15E148,103.0,0.0,missing_or_unknown_user_id
+EVT_014671,,PG_10,2025-11-18T11:41:35-05:00,page_view,Paid Search,Desktop,Googlebot/2.1 (+http://www.google.com/bot.html),3.0,0.0,missing_or_unknown_user_id
+EVT_014737,,PG_09,2025-11-04T12:32:29+01:00,page_view,Organic Search,Desktop,Mozilla/5.0 (compatible; Bingbot/2.0; +http://www.bing.com/bingbot.htm),1.0,0.0,missing_or_unknown_user_id
+EVT_015265,,PG_09,2025-11-18T18:02:15+10:00,page_view,Email,Desktop,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/605.1.15,49.0,0.0,missing_or_unknown_user_id
+EVT_015551,,PG_07,2025-11-12T21:37:29+05:30,begin_checkout,Referral,Desktop,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0,35.0,0.0,missing_or_unknown_user_id
+EVT_015690,,PG_02,2025-12-23T21:59:34+05:30,page_view,Paid Search,Desktop,Mozilla/5.0 (compatible; Bingbot/2.0; +http://www.bing.com/bingbot.htm),3.0,0.0,missing_or_unknown_user_id
+EVT_015819,,PG_10,2025-12-24T17:35:39+01:00,page_view,Paid Search,Tablet,Mozilla/5.0 (Linux; Android 14; Pixel 8) Chrome/124.0.0.0 Mobile,107.0,0.0,missing_or_unknown_user_id
+EVT_001290,USR_0632,PG_99,2025-02-23T03:33:57-05:00,page_view,Organic Search,Desktop,Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) Mobile/15E148,98.0,0.0,invalid_page_id
+EVT_002432,USR_0146,PG_99,2025-03-23T13:29:02+05:30,purchase,Email,Desktop,Mozilla/5.0 (X11; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0,80.0,79.0,invalid_page_id
+EVT_002978,USR_0757,PG_99,2025-03-31T09:06:04-05:00,page_view,Organic Search,Tablet,Mozilla/5.0 (X11; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0,76.0,0.0,invalid_page_id
+EVT_004469,USR_0814,PG_99,2025-04-02T15:10:10+00:00,page_view,Referral,Desktop,Googlebot/2.1 (+http://www.google.com/bot.html),2.0,0.0,invalid_page_id
+EVT_006018,USR_1009,PG_99,2025-05-27T16:36:57+01:00,page_view,Organic Search,Desktop,HeadlessChrome/120.0.6099.109,2.0,0.0,invalid_page_id
+EVT_008393,USR_0959,PG_99,2025-07-04T17:37:23-05:00,begin_checkout,Direct,Mobile,Mozilla/5.0 (Linux; Android 14; Pixel 8) Chrome/124.0.0.0 Mobile,129.0,0.0,invalid_page_id
+EVT_010620,USR_1114,PG_99,2025-09-06T17:17:03+10:00,page_view,Organic Search,Mobile,Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) Mobile/15E148,37.0,0.0,invalid_page_id
+EVT_010796,USR_0395,PG_99,2025-09-14T19:26:42+05:30,page_view,Organic Search,Desktop,Googlebot/2.1 (+http://www.google.com/bot.html),3.0,0.0,invalid_page_id
+EVT_011000,USR_0105,PG_99,2025-09-04T12:47:58+01:00,product_view,Social Media,Mobile,Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) Mobile/15E148,87.0,0.0,invalid_page_id
+EVT_011500,USR_1115,PG_99,2025-09-06T18:30:28+10:00,page_view,Organic Search,Desktop,HeadlessChrome/120.0.6099.109,3.0,0.0,invalid_page_id
+EVT_012251,USR_0359,PG_99,2025-10-03T10:13:17-05:00,add_to_cart,Organic Search,Mobile,Mozilla/5.0 (X11; Linux x86_64; rv:125.0) Gecko/20100101 Firefox/125.0,22.0,0.0,invalid_page_id
+EVT_013463,USR_0382,PG_99,2025-10-15T06:32:46+10:00,page_view,Paid Search,Desktop,Googlebot/2.1 (+http://www.google.com/bot.html),3.0,0.0,invalid_page_id
+EVT_014706,USR_0597,PG_99,2025-11-04T12:31:58+01:00,page_view,Organic Search,Desktop,Mozilla/5.0 (compatible; Bingbot/2.0; +http://www.bing.com/bingbot.htm),2.0,0.0,invalid_page_id
+EVT_015000,USR_0921,PG_99,2025-11-07T13:00:05+05:30,product_view,Paid Search,Mobile,Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/605.1.15,147.0,0.0,invalid_page_id
+EVT_016679,USR_1192,PG_99,2025-12-20T05:04:44-05:00,page_view,Organic Search,Desktop,HeadlessChrome/120.0.6099.109,4.0,0.0,invalid_page_id

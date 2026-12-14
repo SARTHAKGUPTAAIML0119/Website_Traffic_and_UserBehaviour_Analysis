@@ -1,0 +1,10 @@
+test_id,test_name,status,details
+TC01,No duplicate primary keys,PASS,"Duplicate key counts={'dim_date': 0, 'dim_users': 0, 'dim_pages': 0, 'dim_traffic_source': 0, 'fact_sessions': 0, 'fact_events': 0}"
+TC02,No missing required fields,PASS,"Null cell counts={'dim_date': 0, 'dim_users': 0, 'dim_pages': 0, 'dim_traffic_source': 0, 'fact_sessions': 0, 'fact_events': 0}"
+TC03,Valid numeric and categorical value ranges,PASS,"All durations [0..1800], revenue >= 0, flags in {0,1}, funnel_step in [0..5]"
+TC04,Python totals equal SQL totals,PASS,"HumanSess Py=5174/SQL=5174, Rev Py=51877.0/SQL=51877.0"
+TC05,Every fact row has a matching dimension row,PASS,"Orphan FK counts={'sess_user': 0, 'sess_date': 0, 'sess_src': 0, 'sess_entry_pg': 0, 'sess_exit_pg': 0, 'evt_sess': 0, 'evt_user': 0, 'evt_page': 0, 'evt_date': 0, 'evt_src': 0}"
+TC06,No silent row drops (row conservation),PASS,raw=17779 == clean(17659) + quarantined(40) + dups(80)
+TC07,Bot traffic detection and isolation,PASS,"Bot sessions=365, Bot conversions=0"
+TC08,Single-page bounce flag integrity,PASS,Total bounce sessions=2597
+TC09,Timezone normalization and 30-min session split,PASS,USR_0001 midnight-crossing events=3->sessions=2; USR_0002 mixed-TZ events=2->sessions=1
