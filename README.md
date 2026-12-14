@@ -63,7 +63,8 @@ website-traffic-analysis/
 │   ├── 01_generate_data.py
 │   ├── 02_clean_data.py
 │   ├── 03_load_sql.py
-│   └── 04_analysis_charts.py
+│   ├── 04_analysis_charts.py
+│   └── 05_build_excel_dashboard.py
 ├── tests/
 │   └── test_pipeline.py
 ├── reports/
@@ -71,18 +72,20 @@ website-traffic-analysis/
 │   ├── data_quality_log.csv
 │   ├── manual_session_verification.csv
 │   ├── test_results.csv
+│   ├── Website_Traffic_Dashboard.xlsx
 │   ├── charts/
 │   │   ├── 01_monthly_trend.png
 │   │   ├── 02_by_region.png
 │   │   ├── 03_by_category.png
 │   │   └── 04_problem_area.png
 │   └── sql_results/                # CSV exports for Q1-Q7
+├── app.py                          # Interactive Streamlit Dashboard (P11)
 └── README.md
 ```
 
 ---
 
-## 4. How to Run in 5 Steps
+## 4. How to Run in 5 Steps (+ Interactive Dashboard)
 1. **Generate raw clickstream data (seed = 42):**
    ```bash
    python src/01_generate_data.py
@@ -95,13 +98,15 @@ website-traffic-analysis/
    ```bash
    python src/03_load_sql.py
    ```
-4. **Compute KPI JSON and generate 4 PNG analytical charts:**
+4. **Compute KPI JSON, generate 4 PNG analytical charts, and build the Excel dashboard:**
    ```bash
    python src/04_analysis_charts.py
+   python src/05_build_excel_dashboard.py
    ```
-5. **Run automated reconciliation & integrity tests:**
+5. **Run automated reconciliation & integrity tests, then launch the Streamlit dashboard:**
    ```bash
    python tests/test_pipeline.py
+   streamlit run app.py
    ```
 
 ---
